@@ -50,6 +50,10 @@
     {
       "name": "coach-pro",
       "visibility": "private"
+    },
+    {
+      "name": "storikoo",
+      "visibility": "private"
     }
   ],
   "supabase_projects": [
@@ -115,6 +119,17 @@
         "caddy"
       ],
       "source": "piixan-bi/CLAUDE.md"
+    },
+    {
+      "name": "storikoo droplet",
+      "host": "159.65.160.78",
+      "software": [
+        "nginx",
+        "certbot",
+        "pm2"
+      ],
+      "source": "storikoo/CLAUDE.md + PENDIENTES.md",
+      "note": "antes era el droplet de piixan-ai-coupons (liberado 2026-11-25)"
     }
   ],
   "servers_note": "Server software is not in the repos: match infra CVEs against this list too, and mark them 'Por confirmar' (requires SSH from the user's machine)."
