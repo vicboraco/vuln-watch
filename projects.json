@@ -71,14 +71,15 @@
   "servers": [
     {
       "name": "rejovi-admin VPS",
-      "host": "45.55.90.127",
+      "host": "104.131.166.234",
       "software": [
         "nginx (apt, Ubuntu)",
         "certbot",
         "node 24 + pm2"
       ],
       "source": "rejovi-admin/CLAUDE.md",
-      "last_check": "2026-11-19: nginx 1.24.0-2ubuntu7.20"
+      "last_check": "2026-11-19: nginx 1.24.0-2ubuntu7.20",
+      "note": "movido a otro Team de DigitalOcean el 2026-12-02 (antes 45.55.90.127); limit_req/limit_conn por IP desde el 2026-12-02"
     },
     {
       "name": "torneospro VPS",
