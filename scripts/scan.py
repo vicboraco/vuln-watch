@@ -276,6 +276,62 @@ def recent_cves(products, days):
     return out
 
 
+WELL_KNOWN = ["microsoft", "windows", "exchange", "sharepoint", ".net", "iis", "azure", "apple", "ios", "macos",
+    "safari", "webkit", "google", "chrome", "android", "chromium", "linux kernel", "cisco", "fortinet", "fortios",
+    "fortigate", "palo alto", "pan-os", "vmware", "esxi", "citrix", "netscaler", "ivanti", "juniper", "f5", "big-ip",
+    "nginx", "apache", "tomcat", "openssl", "openssh", "node.js", "nodejs", "cpython", "oracle",
+    "mysql", "postgresql", "redis", "docker", "kubernetes", "jenkins", "gitlab", "github", "atlassian", "confluence",
+    "jira", "sap", "adobe", "wordpress", "mozilla", "firefox", "zimbra", "sonicwall", "veeam", "solarwinds",
+    "moveit", "progress", "next.js", "react-dom", "spring framework", "spring boot", "log4j", "samba", "sudo", "glibc", "systemd", "grafana",
+    "traefik", "caddy", "supabase", "vercel", "cloudflare", "aws", "amazon", "ubuntu", "debian", "red hat"]
+
+
+def world_criticals(days):
+    """Critical CVEs worldwide: new CISA KEV entries + NVD CVSS>=9.0 for well-known products."""
+    import datetime
+    end = datetime.datetime.now(datetime.timezone.utc)
+    start = end - datetime.timedelta(days=days)
+    fmt = "%Y-%m-%dT%H:%M:%S.000"
+    out = {"kev": [], "critical": [], "critical_total": 0, "errors": []}
+    try:
+        kev = http_json("https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json")
+        for v in kev.get("vulnerabilities", []):
+            if v.get("dateAdded", "") >= start.strftime("%Y-%m-%d"):
+                out["kev"].append({"id": v["cveID"], "vendor": v.get("vendorProject"), "product": v.get("product"),
+                                   "name": v.get("vulnerabilityName"), "added": v.get("dateAdded"),
+                                   "due": v.get("dueDate"), "ransomware": v.get("knownRansomwareCampaignUse")})
+    except Exception as e:
+        out["errors"].append(f"kev: {e}")
+    idx = 0
+    while True:
+        url = (f"https://services.nvd.nist.gov/rest/json/cves/2.0?cvssV3Severity=CRITICAL"
+               f"&pubStartDate={start.strftime(fmt)}&pubEndDate={end.strftime(fmt)}&resultsPerPage=500&startIndex={idx}")
+        try:
+            res = http_json(url, timeout=90)
+        except Exception as e:
+            out["errors"].append(f"nvd: {e}")
+            break
+        for v in res.get("vulnerabilities", []):
+            c = v["cve"]
+            desc = next((d["value"] for d in c["descriptions"] if d["lang"] == "en"), "")
+            m = c.get("metrics", {})
+            score = next((m[k][0]["cvssData"]["baseScore"] for k in ("cvssMetricV40", "cvssMetricV31", "cvssMetricV30") if m.get(k)), None)
+            out["critical_total"] += 1
+            low = desc.lower()
+            hit = [w for w in WELL_KNOWN if re.search(r"(?<![a-z])" + re.escape(w) + r"(?![a-z])", low)]
+            if hit:
+                out["critical"].append({"id": c["id"], "score": score, "published": c["published"][:10],
+                                        "matched": hit[:3], "description": desc[:400]})
+        idx += 500
+        if idx >= res.get("totalResults", 0):
+            break
+        time.sleep(6.5)
+    kev_ids = {k["id"] for k in out["kev"]}
+    for c in out["critical"]:
+        c["kev"] = c["id"] in kev_ids
+    return out
+
+
 def fetch_cve(cve):
     out = {"id": cve}
     for name, url in [("nvd", f"https://services.nvd.nist.gov/rest/json/cves/2.0?cveId={cve}"),
@@ -312,6 +368,7 @@ if __name__ == "__main__":
                             extra.append(m.group(0).lower())
             result["infra_products"] = sorted(set(products_from_infra(result["projects"])) | set(extra))
             result["recent_infra_cves"] = recent_cves(result["infra_products"], a.recent_days)
+            result["world"] = world_criticals(a.recent_days)
     json.dump(result, open(a.out, "w"), indent=1, default=list)
     if not a.cve:
         for p in result["projects"]:
