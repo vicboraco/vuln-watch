@@ -42,6 +42,15 @@ def parse_package_lock(p):
             yield "npm", name, v["version"], bool(v.get("dev"))
 
 
+def parse_bun_lock(p):  # bun.lock (text format, JSON with trailing commas)
+    txt = re.sub(r",(\s*[}\]])", r"\1", open(p).read())
+    for entry in (json.loads(txt).get("packages") or {}).values():
+        spec = entry[0] if isinstance(entry, list) and entry else ""
+        name, _, ver = spec.rpartition("@")
+        if name and re.match(r"^\d", ver):  # skip workspace:/git/file specs
+            yield "npm", name, ver, False  # bun.lock does not mark dev-only packages
+
+
 def parse_go_mod(p):
     block = False
     for line in open(p):
@@ -73,6 +82,7 @@ def parse_requirements(p):
 
 PARSERS = [
     (lambda f: f == "package-lock.json", parse_package_lock),
+    (lambda f: f == "bun.lock", parse_bun_lock),
     (lambda f: f == "go.mod", parse_go_mod),
     (lambda f: f in ("uv.lock", "poetry.lock"), parse_toml_lock),
     (lambda f: re.match(r"requirements.*\.txt$", f), parse_requirements),

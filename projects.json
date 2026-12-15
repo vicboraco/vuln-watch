@@ -54,6 +54,14 @@
     {
       "name": "storikoo",
       "visibility": "private"
+    },
+    {
+      "name": "cuentos-en-familia",
+      "visibility": "private"
+    },
+    {
+      "name": "cuentos-en-familia-app",
+      "visibility": "private"
     }
   ],
   "supabase_projects": [
