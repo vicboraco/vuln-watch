@@ -86,7 +86,7 @@
         "node 24 + pm2"
       ],
       "source": "rejovi-admin/CLAUDE.md",
-      "last_check": "2026-12-15: kernel 6.8.0-155 (CVE-2026-52910 corregido; CVE-2026-139281 sin parche de Ubuntu); nginx 7.21 confirmado, 7.23 publicado el 11-dic",
+      "last_check": "2026-12-15: kernel 6.8.0-155 (CVE-2026-52910 corregido; CVE-2026-139281 sin parche de Ubuntu, mitigado: sin IPv6 pública); nginx 7.21 confirmado, 7.23 publicado el 11-dic",
       "note": "movido a otro Team de DigitalOcean el 2026-12-02 (antes 45.55.90.127); limit_req/limit_conn por IP desde el 2026-12-02"
     },
     {
@@ -98,7 +98,7 @@
         "pm2"
       ],
       "source": "torneospro/CLAUDE.md",
-      "last_check": "2026-12-15: kernel 6.8.0-155 (CVE-2026-52910 corregido; CVE-2026-139281 sin parche de Ubuntu); nginx 7.21 confirmado, 7.23 publicado el 11-dic"
+      "last_check": "2026-12-15: kernel 6.8.0-155 (CVE-2026-52910 corregido; CVE-2026-139281 sin parche de Ubuntu, mitigado: sin IPv6 pública); nginx 7.21 confirmado, 7.23 publicado el 11-dic"
     },
     {
       "name": "axelo VPS",
@@ -109,7 +109,7 @@
         "systemd Go services"
       ],
       "source": "axelo/CLAUDE.md + README.md",
-      "last_check": "2026-12-15: kernel 6.8.0-155 (CVE-2026-52910 corregido; CVE-2026-139281 sin parche de Ubuntu); nginx 7.21 confirmado, 7.23 publicado el 11-dic"
+      "last_check": "2026-12-15: kernel 6.8.0-155 (CVE-2026-52910 corregido; CVE-2026-139281 sin parche de Ubuntu, mitigado: IPv6 pública quitada de la interfaz el 15-dic); nginx 7.21 confirmado, 7.23 publicado el 11-dic"
     },
     {
       "name": "tracpeak droplets",
@@ -119,7 +119,7 @@
         "caddy"
       ],
       "source": "tracpeak-greenfield/CLAUDE.md",
-      "last_check": "2026-12-15: kernel 6.8.0-155 (CVE-2026-52910 corregido; CVE-2026-139281 sin parche de Ubuntu)"
+      "last_check": "2026-12-15: kernel 6.8.0-155 (CVE-2026-52910 corregido; CVE-2026-139281 sin parche de Ubuntu, mitigado: sin IPv6 pública)"
     },
     {
       "name": "piixan-bi droplet",
@@ -129,7 +129,7 @@
         "caddy"
       ],
       "source": "piixan-bi/CLAUDE.md",
-      "last_check": "2026-12-15: kernel 6.8.0-155 (CVE-2026-52910 corregido; CVE-2026-139281 sin parche de Ubuntu)"
+      "last_check": "2026-12-15: kernel 6.8.0-155 (CVE-2026-52910 corregido; CVE-2026-139281 sin parche de Ubuntu, mitigado: sin IPv6 pública)"
     },
     {
       "name": "storikoo droplet",
@@ -141,7 +141,7 @@
       ],
       "source": "storikoo/CLAUDE.md + PENDIENTES.md",
       "note": "antes era el droplet de piixan-ai-coupons (liberado 2026-11-25)",
-      "last_check": "2026-12-15: kernel 6.8.0-155 (CVE-2026-52910 corregido; CVE-2026-139281 sin parche de Ubuntu); nginx 7.21 confirmado, 7.23 publicado el 11-dic"
+      "last_check": "2026-12-15: kernel 6.8.0-155 (CVE-2026-52910 corregido; CVE-2026-139281 sin parche de Ubuntu, mitigado: sin IPv6 pública); nginx 7.21 confirmado, 7.23 publicado el 11-dic"
     }
   ],
   "servers_note": "Server software is not in the repos: match infra CVEs against this list too, and mark them 'Por confirmar' (requires SSH from the user's machine)."
