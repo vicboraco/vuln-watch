@@ -1,0 +1,4900 @@
+{
+ "projects": [
+  {
+   "project": "axelo@main",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/axelo@main",
+   "package_count": 282,
+   "findings": [
+    {
+     "id": "GHSA-ghv9-86vm-4v8m",
+     "aliases": [
+      "CVE-2026-137199"
+     ],
+     "severity": "CRITICAL",
+     "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "dashboard/package-lock.json"
+     ],
+     "published": "2026-12-01T02:58:48Z"
+    },
+    {
+     "id": "GHSA-m6qr-m48x-3xhh",
+     "aliases": [
+      "CVE-2026-137198"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "dashboard/package-lock.json"
+     ],
+     "published": "2026-12-04T00:14:09Z"
+    },
+    {
+     "id": "GHSA-w3gc-668g-rf8f",
+     "aliases": [
+      "CVE-2026-137197"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.8",
+      "7.1.1"
+     ],
+     "fix": "7.1.1",
+     "dev_only": true,
+     "files": [
+      "dashboard/package-lock.json"
+     ],
+     "published": "2026-12-04T19:52:52Z"
+    },
+    {
+     "id": "GO-2026-7037",
+     "aliases": [
+      "BIT-golang-2026-97048",
+      "CVE-2026-97048"
+     ],
+     "severity": "UNKNOWN",
+     "summary": "Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart",
+     "ecosystem": "Go",
+     "package": "stdlib",
+     "version": "1.26.11",
+     "fixed": [
+      "1.26.12",
+      "1.27.5"
+     ],
+     "fix": "1.26.12",
+     "dev_only": null,
+     "files": [
+      "go.mod"
+     ],
+     "published": "2026-12-08T23:02:11Z"
+    },
+    {
+     "id": "GO-2026-7039",
+     "aliases": [
+      "BIT-golang-2026-97049",
+      "CVE-2026-97049"
+     ],
+     "severity": "UNKNOWN",
+     "summary": "Small field names can pin large Content-Disposition headers in memory in mime/multipart",
+     "ecosystem": "Go",
+     "package": "stdlib",
+     "version": "1.26.11",
+     "fixed": [
+      "1.26.12",
+      "1.27.5"
+     ],
+     "fix": "1.26.12",
+     "dev_only": null,
+     "files": [
+      "go.mod"
+     ],
+     "published": "2026-12-08T23:02:11Z"
+    },
+    {
+     "id": "GO-2026-7049",
+     "aliases": [
+      "BIT-golang-2026-97053",
+      "CVE-2026-97053"
+     ],
+     "severity": "UNKNOWN",
+     "summary": "HTTPS proxy HTTP/2 connection pooled under target authority in net/http",
+     "ecosystem": "Go",
+     "package": "stdlib",
+     "version": "1.26.11",
+     "fixed": [
+      "1.26.12",
+      "1.27.5"
+     ],
+     "fix": "1.26.12",
+     "dev_only": null,
+     "files": [
+      "go.mod"
+     ],
+     "published": "2026-12-08T23:02:11Z"
+    },
+    {
+     "id": "GO-2026-7051",
+     "aliases": [
+      "BIT-golang-2026-97044",
+      "CVE-2026-97044"
+     ],
+     "severity": "UNKNOWN",
+     "summary": "Excessive CPU consumption in IDNA processing in net/http",
+     "ecosystem": "Go",
+     "package": "stdlib",
+     "version": "1.26.11",
+     "fixed": [
+      "1.26.12",
+      "1.27.5"
+     ],
+     "fix": "1.26.12",
+     "dev_only": null,
+     "files": [
+      "go.mod"
+     ],
+     "published": "2026-12-08T23:02:11Z"
+    },
+    {
+     "id": "GO-2026-7052",
+     "aliases": [
+      "BIT-golang-2026-97047",
+      "CVE-2026-97047"
+     ],
+     "severity": "UNKNOWN",
+     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+     "ecosystem": "Go",
+     "package": "stdlib",
+     "version": "1.26.11",
+     "fixed": [
+      "1.26.12",
+      "1.27.5"
+     ],
+     "fix": "1.26.12",
+     "dev_only": null,
+     "files": [
+      "go.mod"
+     ],
+     "published": "2026-12-08T23:02:11Z"
+    },
+    {
+     "id": "GO-2026-6824",
+     "aliases": [
+      "CVE-2026-118681",
+      "GHSA-rqrp-8cg2-5958"
+     ],
+     "severity": "UNKNOWN",
+     "summary": "Route context mutation in SupressNotFound middleware in github.com/go-chi/chi",
+     "ecosystem": "Go",
+     "package": "github.com/go-chi/chi/v5",
+     "version": "v5.4.0",
+     "fixed": [
+      "5.5.0"
+     ],
+     "fix": "5.5.0",
+     "dev_only": null,
+     "files": [
+      "go.mod"
+     ],
+     "published": "2026-12-09T23:02:18Z"
+    },
+    {
+     "id": "GO-2026-7051",
+     "aliases": [
+      "BIT-golang-2026-97044",
+      "CVE-2026-97044"
+     ],
+     "severity": "UNKNOWN",
+     "summary": "Excessive CPU consumption in IDNA processing in net/http",
+     "ecosystem": "Go",
+     "package": "golang.org/x/net",
+     "version": "v0.63.0",
+     "fixed": [
+      "0.64.0"
+     ],
+     "fix": "0.64.0",
+     "dev_only": null,
+     "files": [
+      "go.mod"
+     ],
+     "published": "2026-12-08T23:02:11Z"
+    },
+    {
+     "id": "GO-2026-7052",
+     "aliases": [
+      "BIT-golang-2026-97047",
+      "CVE-2026-97047"
+     ],
+     "severity": "UNKNOWN",
+     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+     "ecosystem": "Go",
+     "package": "golang.org/x/net",
+     "version": "v0.63.0",
+     "fixed": [
+      "0.64.0"
+     ],
+     "fix": "0.64.0",
+     "dev_only": null,
+     "files": [
+      "go.mod"
+     ],
+     "published": "2026-12-08T23:02:11Z"
+    }
+   ],
+   "infra": {
+    "images": [
+     {
+      "file": "docker-compose.yml",
+      "image": "postgres:16-alpine"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "redis:7-alpine"
+     }
+    ],
+    "nginx": [],
+    "terraform_providers": [],
+    "system_packages": [
+     {
+      "file": "scripts/setup-server.sh",
+      "cmd": "apt-get install -y -qq \\"
+     }
+    ],
+    "go_directive": [
+     {
+      "file": "go.mod",
+      "go": "1.26.1"
+     }
+    ]
+   }
+  },
+  {
+   "project": "coach-pro@main",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/coach-pro@main",
+   "package_count": 138,
+   "findings": [
+    {
+     "id": "GHSA-42h4-gpjh-8xhf",
+     "aliases": [
+      "CVE-2026-145165"
+     ],
+     "severity": "HIGH",
+     "summary": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T18:50:56Z"
+    },
+    {
+     "id": "GHSA-67qx-9g9r-35qr",
+     "aliases": [
+      "CVE-2026-145164"
+     ],
+     "severity": "HIGH",
+     "summary": "domutils: Nested feed items multiply media objects in getFeed()",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T19:48:52Z"
+    },
+    {
+     "id": "GHSA-5pwf-qwq7-cwxj",
+     "aliases": [
+      "CVE-2026-145166"
+     ],
+     "severity": "MEDIUM",
+     "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T18:48:50Z"
+    },
+    {
+     "id": "GHSA-f3vc-4w2g-4762",
+     "aliases": [
+      "CVE-2026-145167"
+     ],
+     "severity": "MEDIUM",
+     "summary": "domutils: Deeply nested documents overflow the call stack during text extraction",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T18:49:00Z"
+    },
+    {
+     "id": "GHSA-pvqx-4ghw-x6gp",
+     "aliases": [
+      "CVE-2026-145158"
+     ],
+     "severity": "MEDIUM",
+     "summary": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T18:48:30Z"
+    },
+    {
+     "id": "GHSA-qx47-vpjg-465w",
+     "aliases": [
+      "CVE-2026-145168"
+     ],
+     "severity": "MEDIUM",
+     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T18:49:10Z"
+    },
+    {
+     "id": "GHSA-w5hq-g745-h8pq",
+     "aliases": [
+      "CVE-2026-41907",
+      "CVE-2026-41988"
+     ],
+     "severity": "MEDIUM",
+     "summary": "uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided",
+     "ecosystem": "npm",
+     "package": "uuid",
+     "version": "9.0.1",
+     "fixed": [
+      "11.1.1",
+      "12.0.1",
+      "13.0.1"
+     ],
+     "fix": "11.1.1",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-04-22T20:53:24Z"
+    }
+   ],
+   "infra": {
+    "images": [],
+    "nginx": [],
+    "terraform_providers": [],
+    "system_packages": []
+   }
+  },
+  {
+   "project": "cuentos-en-familia-app@main",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/cuentos-en-familia-app@main",
+   "package_count": 842,
+   "findings": [
+    {
+     "id": "GHSA-ghv9-86vm-4v8m",
+     "aliases": [
+      "CVE-2026-137199"
+     ],
+     "severity": "CRITICAL",
+     "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-01T02:58:48Z"
+    },
+    {
+     "id": "GHSA-m6qr-m48x-3xhh",
+     "aliases": [
+      "CVE-2026-137198"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-04T00:14:09Z"
+    },
+    {
+     "id": "GHSA-w3gc-668g-rf8f",
+     "aliases": [
+      "CVE-2026-137197"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.8",
+      "7.1.1"
+     ],
+     "fix": "7.1.1",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-04T19:52:52Z"
+    },
+    {
+     "id": "GHSA-rwwr-mcmf-whxp",
+     "aliases": [
+      "CVE-2026-124078"
+     ],
+     "severity": "HIGH",
+     "summary": "plist has uncontrolled recursion in its binary property-list parser",
+     "ecosystem": "npm",
+     "package": "plist",
+     "version": "3.1.1",
+     "fixed": [
+      "5.0.1"
+     ],
+     "fix": "5.0.1",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-11-06T21:31:32Z"
+    },
+    {
+     "id": "GHSA-c859-jr93-m5j4",
+     "aliases": [
+      "CVE-2026-140006"
+     ],
+     "severity": "MEDIUM",
+     "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
+     "ecosystem": "npm",
+     "package": "minimatch",
+     "version": "10.2.6",
+     "fixed": [
+      "11.0.8"
+     ],
+     "fix": "11.0.8",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-01T18:06:47Z"
+    },
+    {
+     "id": "GHSA-g3hv-75wg-m249",
+     "aliases": [
+      "CVE-2026-118764"
+     ],
+     "severity": "MEDIUM",
+     "summary": "minimatch has potential denial of service via globparts amplification",
+     "ecosystem": "npm",
+     "package": "minimatch",
+     "version": "10.2.6",
+     "fixed": [
+      "11.0.1"
+     ],
+     "fix": "11.0.1",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-10-30T23:09:55Z"
+    }
+   ],
+   "infra": {
+    "images": [],
+    "nginx": [],
+    "terraform_providers": [],
+    "system_packages": []
+   }
+  },
+  {
+   "project": "cuentos-en-familia@main",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/cuentos-en-familia@main",
+   "package_count": 540,
+   "findings": [
+    {
+     "id": "GHSA-ghv9-86vm-4v8m",
+     "aliases": [
+      "CVE-2026-137199"
+     ],
+     "severity": "CRITICAL",
+     "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": false,
+     "files": [
+      "bun.lock"
+     ],
+     "published": "2026-12-01T02:58:48Z"
+    },
+    {
+     "id": "GHSA-m9gg-hp2v-232j",
+     "aliases": [
+      "CVE-2026-101916"
+     ],
+     "severity": "HIGH",
+     "summary": "@grpc/grpc-js: In certain configurations, getAuthContext can return unauthorized certificates as though they were authorized",
+     "ecosystem": "npm",
+     "package": "@grpc/grpc-js",
+     "version": "1.9.16",
+     "fixed": [
+      "1.13.6",
+      "1.14.5"
+     ],
+     "fix": "1.13.6",
+     "dev_only": false,
+     "files": [
+      "bun.lock"
+     ],
+     "published": "2026-09-30T15:35:53Z"
+    },
+    {
+     "id": "GHSA-m6qr-m48x-3xhh",
+     "aliases": [
+      "CVE-2026-137198"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": false,
+     "files": [
+      "bun.lock"
+     ],
+     "published": "2026-12-04T00:14:09Z"
+    },
+    {
+     "id": "GHSA-w3gc-668g-rf8f",
+     "aliases": [
+      "CVE-2026-137197"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.8",
+      "7.1.1"
+     ],
+     "fix": "7.1.1",
+     "dev_only": false,
+     "files": [
+      "bun.lock"
+     ],
+     "published": "2026-12-04T19:52:52Z"
+    },
+    {
+     "id": "GHSA-7487-9gcw-9w8w",
+     "aliases": [
+      "CVE-2026-140001"
+     ],
+     "severity": "HIGH",
+     "summary": "websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
+     "ecosystem": "npm",
+     "package": "websocket-driver",
+     "version": "0.8.0",
+     "fixed": [
+      "0.8.1"
+     ],
+     "fix": "0.8.1",
+     "dev_only": false,
+     "files": [
+      "bun.lock"
+     ],
+     "published": "2026-12-01T19:12:33Z"
+    },
+    {
+     "id": "GHSA-j7r2-xppq-m353",
+     "aliases": [
+      "CVE-2026-140000"
+     ],
+     "severity": "HIGH",
+     "summary": "websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
+     "ecosystem": "npm",
+     "package": "websocket-driver",
+     "version": "0.8.0",
+     "fixed": [
+      "0.8.2"
+     ],
+     "fix": "0.8.2",
+     "dev_only": false,
+     "files": [
+      "bun.lock"
+     ],
+     "published": "2026-12-03T02:45:03Z"
+    },
+    {
+     "id": "GHSA-mxfr-rg9v-vp3c",
+     "aliases": [
+      "CVE-2026-144303"
+     ],
+     "severity": "HIGH",
+     "summary": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
+     "ecosystem": "npm",
+     "package": "websocket-driver",
+     "version": "0.8.0",
+     "fixed": [
+      "0.8.3"
+     ],
+     "fix": "0.8.3",
+     "dev_only": false,
+     "files": [
+      "bun.lock"
+     ],
+     "published": "2026-12-04T21:54:48Z"
+    },
+    {
+     "id": "GHSA-pgmr-8h6h-x8vv",
+     "aliases": [
+      "CVE-2026-144302"
+     ],
+     "severity": "HIGH",
+     "summary": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
+     "ecosystem": "npm",
+     "package": "websocket-driver",
+     "version": "0.8.0",
+     "fixed": [
+      "0.8.3"
+     ],
+     "fix": "0.8.3",
+     "dev_only": false,
+     "files": [
+      "bun.lock"
+     ],
+     "published": "2026-12-04T21:54:20Z"
+    },
+    {
+     "id": "GHSA-v674-7268-hvqh",
+     "aliases": [
+      "CVE-2026-140002"
+     ],
+     "severity": "HIGH",
+     "summary": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+     "ecosystem": "npm",
+     "package": "websocket-driver",
+     "version": "0.8.0",
+     "fixed": [
+      "0.8.1"
+     ],
+     "fix": "0.8.1",
+     "dev_only": false,
+     "files": [
+      "bun.lock"
+     ],
+     "published": "2026-12-01T19:10:56Z"
+    }
+   ],
+   "infra": {
+    "images": [],
+    "nginx": [],
+    "terraform_providers": [],
+    "system_packages": []
+   }
+  },
+  {
+   "project": "docs@main",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/docs@main",
+   "package_count": 0,
+   "findings": [],
+   "infra": {
+    "images": [],
+    "nginx": [],
+    "terraform_providers": [],
+    "system_packages": []
+   }
+  },
+  {
+   "project": "mintlify-docs@main",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/mintlify-docs@main",
+   "package_count": 0,
+   "findings": [],
+   "infra": {
+    "images": [],
+    "nginx": [],
+    "terraform_providers": [],
+    "system_packages": []
+   }
+  },
+  {
+   "project": "piixan-ai-coupons@fix_seguridad",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/piixan-ai-coupons@fix_seguridad",
+   "package_count": 273,
+   "findings": [
+    {
+     "id": "GHSA-22wc-j8c9-7gxg",
+     "aliases": [
+      "CVE-2026-144395"
+     ],
+     "severity": "MEDIUM",
+     "summary": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
+     "ecosystem": "PyPI",
+     "package": "filelock",
+     "version": "4.2.12",
+     "fixed": [
+      "4.3.0"
+     ],
+     "fix": "4.3.0",
+     "dev_only": null,
+     "files": [
+      "uv.lock"
+     ],
+     "published": "2026-12-04T22:19:18Z"
+    },
+    {
+     "id": "GHSA-c7vg-7rqj-fjhq",
+     "aliases": [
+      "CVE-2026-144340"
+     ],
+     "severity": "MEDIUM",
+     "summary": "filelock: Untrusted lock waits can stall release of private async locks",
+     "ecosystem": "PyPI",
+     "package": "filelock",
+     "version": "4.2.12",
+     "fixed": [
+      "4.3.0"
+     ],
+     "fix": "4.3.0",
+     "dev_only": null,
+     "files": [
+      "uv.lock"
+     ],
+     "published": "2026-12-04T21:39:17Z"
+    },
+    {
+     "id": "GHSA-cx2x-xp53-fq3w",
+     "aliases": [
+      "CVE-2026-144335"
+     ],
+     "severity": "MEDIUM",
+     "summary": "filelock: Failed async lock construction disables fork resets for other locks",
+     "ecosystem": "PyPI",
+     "package": "filelock",
+     "version": "4.2.12",
+     "fixed": [
+      "4.3.0"
+     ],
+     "fix": "4.3.0",
+     "dev_only": null,
+     "files": [
+      "uv.lock"
+     ],
+     "published": "2026-12-04T21:41:46Z"
+    },
+    {
+     "id": "GHSA-fmp2-7mgr-gp5h",
+     "aliases": [
+      "CVE-2026-144334"
+     ],
+     "severity": "MEDIUM",
+     "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+     "ecosystem": "PyPI",
+     "package": "filelock",
+     "version": "4.2.12",
+     "fixed": [
+      "4.3.0"
+     ],
+     "fix": "4.3.0",
+     "dev_only": null,
+     "files": [
+      "uv.lock"
+     ],
+     "published": "2026-12-04T22:51:31Z"
+    },
+    {
+     "id": "GHSA-jcf5-mpj4-xfg8",
+     "aliases": [
+      "CVE-2026-144349"
+     ],
+     "severity": "MEDIUM",
+     "summary": "filelock: ReadWriteLock can remove unrelated empty directories",
+     "ecosystem": "PyPI",
+     "package": "filelock",
+     "version": "4.2.12",
+     "fixed": [
+      "4.3.0"
+     ],
+     "fix": "4.3.0",
+     "dev_only": null,
+     "files": [
+      "uv.lock"
+     ],
+     "published": "2026-12-04T21:37:56Z"
+    }
+   ],
+   "infra": {
+    "images": [
+     {
+      "file": "docker-compose.imagen.yml",
+      "image": "${MOTOR_IMAGEN_DIGEST}"
+     },
+     {
+      "file": "docker-compose.imagen.yml",
+      "image": "${MOTOR_IMAGEN_DIGEST}"
+     },
+     {
+      "file": "docker-compose.imagen.yml",
+      "image": "${MOTOR_IMAGEN_DIGEST}"
+     },
+     {
+      "file": "docker-compose.imagen.yml",
+      "image": "${MOTOR_IMAGEN_DIGEST}"
+     },
+     {
+      "file": "docker-compose.imagen.yml",
+      "image": "${MOTOR_IMAGEN_DIGEST}"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "postgres:16-alpine@sha256:721873c34ceb9f8d8fc265984940dc982404c105f19ad51be9fdc5970a6080ea"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "redis:7-alpine@sha256:858f009f9709ce576febc734aa78b8f6d624b82571f9ddb6bda4377c833b3499"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "bitnamilegacy/minio:2025.7.23-debian-12-r5@sha256:6dabb4a2088c9a79908de3bc05f4586c23ad2182c8908e7e3acbf61c1467fb20"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "traefik:v3.1@sha256:74d72c7a1345984f186bddbabcc462b2128d0d8054177dc84afaeac4db1f0f56"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "prom/prometheus:v2.54.1@sha256:f6639335d34a77d9d9db382b92eeb7fc00934be8eae81dbc03b31cfe90411a94"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "grafana/grafana:11.2.0@sha256:408afb9726de5122b00a2576763a8a57a3c86d5b0eff5305bc994ceb3eb96c3f"
+     },
+     {
+      "file": "Dockerfile",
+      "image": "node:22-alpine"
+     },
+     {
+      "file": "Dockerfile",
+      "image": "python:3.12-slim-bookworm"
+     },
+     {
+      "file": "Dockerfile",
+      "image": "python:3.12-slim-bookworm"
+     },
+     {
+      "file": "docker-compose.seguro.yml",
+      "image": "alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc"
+     },
+     {
+      "file": "despliegue/conector-shopify/docker-compose.yml",
+      "image": "${MOTOR_IMAGEN_DIGEST:?digest"
+     },
+     {
+      "file": "despliegue/conector-shopify/docker-compose.yml",
+      "image": "${MOTOR_IMAGEN_DIGEST:?digest"
+     }
+    ],
+    "nginx": [],
+    "terraform_providers": [
+     {
+      "file": "despliegue/cloudflare/.terraform.lock.hcl",
+      "provider": "registry.opentofu.org/cloudflare/cloudflare",
+      "version": "5.25.0"
+     }
+    ],
+    "system_packages": [
+     {
+      "file": "Dockerfile",
+      "cmd": "apt-get install -y --no-install-recommends ca-certificates curl gnupg \\"
+     },
+     {
+      "file": "Dockerfile",
+      "cmd": "apt-get install -y --no-install-recommends postgresql-client-16 \\"
+     },
+     {
+      "file": "despliegue/servidor/instalar.sh",
+      "cmd": "apt-get install -y -qq debian-keyring debian-archive-keyring apt-transport-https curl >/dev/null"
+     },
+     {
+      "file": "despliegue/servidor/instalar.sh",
+      "cmd": "apt-get install -y -qq caddy >/dev/null"
+     }
+    ]
+   }
+  },
+  {
+   "project": "piixan-ai-coupons@main",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/piixan-ai-coupons@main",
+   "package_count": 273,
+   "findings": [
+    {
+     "id": "GHSA-22wc-j8c9-7gxg",
+     "aliases": [
+      "CVE-2026-144395"
+     ],
+     "severity": "MEDIUM",
+     "summary": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
+     "ecosystem": "PyPI",
+     "package": "filelock",
+     "version": "4.2.12",
+     "fixed": [
+      "4.3.0"
+     ],
+     "fix": "4.3.0",
+     "dev_only": null,
+     "files": [
+      "uv.lock"
+     ],
+     "published": "2026-12-04T22:19:18Z"
+    },
+    {
+     "id": "GHSA-c7vg-7rqj-fjhq",
+     "aliases": [
+      "CVE-2026-144340"
+     ],
+     "severity": "MEDIUM",
+     "summary": "filelock: Untrusted lock waits can stall release of private async locks",
+     "ecosystem": "PyPI",
+     "package": "filelock",
+     "version": "4.2.12",
+     "fixed": [
+      "4.3.0"
+     ],
+     "fix": "4.3.0",
+     "dev_only": null,
+     "files": [
+      "uv.lock"
+     ],
+     "published": "2026-12-04T21:39:17Z"
+    },
+    {
+     "id": "GHSA-cx2x-xp53-fq3w",
+     "aliases": [
+      "CVE-2026-144335"
+     ],
+     "severity": "MEDIUM",
+     "summary": "filelock: Failed async lock construction disables fork resets for other locks",
+     "ecosystem": "PyPI",
+     "package": "filelock",
+     "version": "4.2.12",
+     "fixed": [
+      "4.3.0"
+     ],
+     "fix": "4.3.0",
+     "dev_only": null,
+     "files": [
+      "uv.lock"
+     ],
+     "published": "2026-12-04T21:41:46Z"
+    },
+    {
+     "id": "GHSA-fmp2-7mgr-gp5h",
+     "aliases": [
+      "CVE-2026-144334"
+     ],
+     "severity": "MEDIUM",
+     "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+     "ecosystem": "PyPI",
+     "package": "filelock",
+     "version": "4.2.12",
+     "fixed": [
+      "4.3.0"
+     ],
+     "fix": "4.3.0",
+     "dev_only": null,
+     "files": [
+      "uv.lock"
+     ],
+     "published": "2026-12-04T22:51:31Z"
+    },
+    {
+     "id": "GHSA-jcf5-mpj4-xfg8",
+     "aliases": [
+      "CVE-2026-144349"
+     ],
+     "severity": "MEDIUM",
+     "summary": "filelock: ReadWriteLock can remove unrelated empty directories",
+     "ecosystem": "PyPI",
+     "package": "filelock",
+     "version": "4.2.12",
+     "fixed": [
+      "4.3.0"
+     ],
+     "fix": "4.3.0",
+     "dev_only": null,
+     "files": [
+      "uv.lock"
+     ],
+     "published": "2026-12-04T21:37:56Z"
+    }
+   ],
+   "infra": {
+    "images": [
+     {
+      "file": "docker-compose.imagen.yml",
+      "image": "${MOTOR_IMAGEN_DIGEST}"
+     },
+     {
+      "file": "docker-compose.imagen.yml",
+      "image": "${MOTOR_IMAGEN_DIGEST}"
+     },
+     {
+      "file": "docker-compose.imagen.yml",
+      "image": "${MOTOR_IMAGEN_DIGEST}"
+     },
+     {
+      "file": "docker-compose.imagen.yml",
+      "image": "${MOTOR_IMAGEN_DIGEST}"
+     },
+     {
+      "file": "docker-compose.imagen.yml",
+      "image": "${MOTOR_IMAGEN_DIGEST}"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "postgres:16-alpine@sha256:721873c34ceb9f8d8fc265984940dc982404c105f19ad51be9fdc5970a6080ea"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "redis:7-alpine@sha256:858f009f9709ce576febc734aa78b8f6d624b82571f9ddb6bda4377c833b3499"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "bitnamilegacy/minio:2025.7.23-debian-12-r5@sha256:6dabb4a2088c9a79908de3bc05f4586c23ad2182c8908e7e3acbf61c1467fb20"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "traefik:v3.1@sha256:74d72c7a1345984f186bddbabcc462b2128d0d8054177dc84afaeac4db1f0f56"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "prom/prometheus:v2.54.1@sha256:f6639335d34a77d9d9db382b92eeb7fc00934be8eae81dbc03b31cfe90411a94"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "grafana/grafana:11.2.0@sha256:408afb9726de5122b00a2576763a8a57a3c86d5b0eff5305bc994ceb3eb96c3f"
+     },
+     {
+      "file": "Dockerfile",
+      "image": "node:22-alpine"
+     },
+     {
+      "file": "Dockerfile",
+      "image": "python:3.12-slim-bookworm"
+     },
+     {
+      "file": "Dockerfile",
+      "image": "python:3.12-slim-bookworm"
+     },
+     {
+      "file": "docker-compose.seguro.yml",
+      "image": "alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc"
+     },
+     {
+      "file": "despliegue/conector-shopify/docker-compose.yml",
+      "image": "${MOTOR_IMAGEN_DIGEST:?digest"
+     },
+     {
+      "file": "despliegue/conector-shopify/docker-compose.yml",
+      "image": "${MOTOR_IMAGEN_DIGEST:?digest"
+     }
+    ],
+    "nginx": [],
+    "terraform_providers": [
+     {
+      "file": "despliegue/cloudflare/.terraform.lock.hcl",
+      "provider": "registry.opentofu.org/cloudflare/cloudflare",
+      "version": "5.25.0"
+     }
+    ],
+    "system_packages": [
+     {
+      "file": "Dockerfile",
+      "cmd": "apt-get install -y --no-install-recommends ca-certificates curl gnupg \\"
+     },
+     {
+      "file": "Dockerfile",
+      "cmd": "apt-get install -y --no-install-recommends postgresql-client-16 \\"
+     },
+     {
+      "file": "despliegue/servidor/instalar.sh",
+      "cmd": "apt-get install -y -qq debian-keyring debian-archive-keyring apt-transport-https curl >/dev/null"
+     },
+     {
+      "file": "despliegue/servidor/instalar.sh",
+      "cmd": "apt-get install -y -qq caddy >/dev/null"
+     }
+    ]
+   }
+  },
+  {
+   "project": "piixan-bi@dev",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/piixan-bi@dev",
+   "package_count": 635,
+   "findings": [
+    {
+     "id": "GHSA-3qf3-8w2g-rqmx",
+     "aliases": [
+      "CVE-2024-33663",
+      "CVE-2026-85394",
+      "GHSA-6c5p-j8vq-pqhj",
+      "PYSEC-2024-232",
+      "PYSEC-2026-4298"
+     ],
+     "severity": "CRITICAL",
+     "summary": "python-jose algorithm confusion guard bypassed by DER-encoded public keys",
+     "ecosystem": "PyPI",
+     "package": "python-jose",
+     "version": "3.5.0",
+     "fixed": [],
+     "fix": null,
+     "dev_only": null,
+     "files": [
+      "backend/requirements.txt"
+     ],
+     "published": "2026-09-03T21:31:15Z"
+    },
+    {
+     "id": "PYSEC-2026-4298",
+     "aliases": [
+      "CVE-2024-33663",
+      "CVE-2026-85394",
+      "GHSA-3qf3-8w2g-rqmx",
+      "GHSA-6c5p-j8vq-pqhj",
+      "PYSEC-2024-232"
+     ],
+     "severity": "CRITICAL",
+     "summary": "python-jose algorithm confusion guard bypassed by DER-encoded public keys",
+     "ecosystem": "PyPI",
+     "package": "python-jose",
+     "version": "3.5.0",
+     "fixed": [],
+     "fix": null,
+     "dev_only": null,
+     "files": [
+      "backend/requirements.txt"
+     ],
+     "published": "2026-10-15T10:22:43.820157Z"
+    },
+    {
+     "id": "GHSA-ghv9-86vm-4v8m",
+     "aliases": [
+      "CVE-2026-137199"
+     ],
+     "severity": "CRITICAL",
+     "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "frontend-next/package-lock.json"
+     ],
+     "published": "2026-12-01T02:58:48Z"
+    },
+    {
+     "id": "GHSA-fhjh-xqqj-cjf5",
+     "aliases": [
+      "CVE-2026-92786"
+     ],
+     "severity": "HIGH",
+     "summary": "LightGBM crafted text models can cause out-of-bounds writes during SHAP prediction",
+     "ecosystem": "PyPI",
+     "package": "lightgbm",
+     "version": "4.6.0",
+     "fixed": [],
+     "fix": null,
+     "dev_only": null,
+     "files": [
+      "backend/requirements.txt"
+     ],
+     "published": "2026-09-16T21:32:55Z"
+    },
+    {
+     "id": "GHSA-m6qr-m48x-3xhh",
+     "aliases": [
+      "CVE-2026-137198"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "frontend-next/package-lock.json"
+     ],
+     "published": "2026-12-04T00:14:09Z"
+    },
+    {
+     "id": "GHSA-w3gc-668g-rf8f",
+     "aliases": [
+      "CVE-2026-137197"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.8",
+      "7.1.1"
+     ],
+     "fix": "7.1.1",
+     "dev_only": true,
+     "files": [
+      "frontend-next/package-lock.json"
+     ],
+     "published": "2026-12-04T19:52:52Z"
+    }
+   ],
+   "infra": {
+    "images": [
+     {
+      "file": "docker-compose.yml",
+      "image": "redis:7-alpine"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "postgres:16-alpine"
+     },
+     {
+      "file": "backend/Dockerfile",
+      "image": "python:3.12-slim-bookworm"
+     },
+     {
+      "file": "frontend-next/Dockerfile",
+      "image": "node:24.22.1-alpine"
+     },
+     {
+      "file": "frontend-next/Dockerfile",
+      "image": "node:24.22.1-alpine"
+     },
+     {
+      "file": "frontend-next/Dockerfile",
+      "image": "node:24.22.1-alpine"
+     }
+    ],
+    "nginx": [],
+    "terraform_providers": [],
+    "system_packages": [
+     {
+      "file": "backend/Dockerfile",
+      "cmd": "apt-get install -y --no-install-recommends libgomp1 && rm -rf /var/lib/apt/lists/*"
+     }
+    ]
+   }
+  },
+  {
+   "project": "piixan-bi@main",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/piixan-bi@main",
+   "package_count": 635,
+   "findings": [
+    {
+     "id": "GHSA-3qf3-8w2g-rqmx",
+     "aliases": [
+      "CVE-2024-33663",
+      "CVE-2026-85394",
+      "GHSA-6c5p-j8vq-pqhj",
+      "PYSEC-2024-232",
+      "PYSEC-2026-4298"
+     ],
+     "severity": "CRITICAL",
+     "summary": "python-jose algorithm confusion guard bypassed by DER-encoded public keys",
+     "ecosystem": "PyPI",
+     "package": "python-jose",
+     "version": "3.5.0",
+     "fixed": [],
+     "fix": null,
+     "dev_only": null,
+     "files": [
+      "backend/requirements.txt"
+     ],
+     "published": "2026-09-03T21:31:15Z"
+    },
+    {
+     "id": "PYSEC-2026-4298",
+     "aliases": [
+      "CVE-2024-33663",
+      "CVE-2026-85394",
+      "GHSA-3qf3-8w2g-rqmx",
+      "GHSA-6c5p-j8vq-pqhj",
+      "PYSEC-2024-232"
+     ],
+     "severity": "CRITICAL",
+     "summary": "python-jose algorithm confusion guard bypassed by DER-encoded public keys",
+     "ecosystem": "PyPI",
+     "package": "python-jose",
+     "version": "3.5.0",
+     "fixed": [],
+     "fix": null,
+     "dev_only": null,
+     "files": [
+      "backend/requirements.txt"
+     ],
+     "published": "2026-10-15T10:22:43.820157Z"
+    },
+    {
+     "id": "GHSA-ghv9-86vm-4v8m",
+     "aliases": [
+      "CVE-2026-137199"
+     ],
+     "severity": "CRITICAL",
+     "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "frontend-next/package-lock.json"
+     ],
+     "published": "2026-12-01T02:58:48Z"
+    },
+    {
+     "id": "GHSA-fhjh-xqqj-cjf5",
+     "aliases": [
+      "CVE-2026-92786"
+     ],
+     "severity": "HIGH",
+     "summary": "LightGBM crafted text models can cause out-of-bounds writes during SHAP prediction",
+     "ecosystem": "PyPI",
+     "package": "lightgbm",
+     "version": "4.6.0",
+     "fixed": [],
+     "fix": null,
+     "dev_only": null,
+     "files": [
+      "backend/requirements.txt"
+     ],
+     "published": "2026-09-16T21:32:55Z"
+    },
+    {
+     "id": "GHSA-m6qr-m48x-3xhh",
+     "aliases": [
+      "CVE-2026-137198"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "frontend-next/package-lock.json"
+     ],
+     "published": "2026-12-04T00:14:09Z"
+    },
+    {
+     "id": "GHSA-w3gc-668g-rf8f",
+     "aliases": [
+      "CVE-2026-137197"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.8",
+      "7.1.1"
+     ],
+     "fix": "7.1.1",
+     "dev_only": true,
+     "files": [
+      "frontend-next/package-lock.json"
+     ],
+     "published": "2026-12-04T19:52:52Z"
+    }
+   ],
+   "infra": {
+    "images": [
+     {
+      "file": "docker-compose.yml",
+      "image": "redis:7-alpine"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "postgres:16-alpine"
+     },
+     {
+      "file": "backend/Dockerfile",
+      "image": "python:3.12-slim-bookworm"
+     },
+     {
+      "file": "frontend-next/Dockerfile",
+      "image": "node:24.22.1-alpine"
+     },
+     {
+      "file": "frontend-next/Dockerfile",
+      "image": "node:24.22.1-alpine"
+     },
+     {
+      "file": "frontend-next/Dockerfile",
+      "image": "node:24.22.1-alpine"
+     }
+    ],
+    "nginx": [],
+    "terraform_providers": [],
+    "system_packages": [
+     {
+      "file": "backend/Dockerfile",
+      "cmd": "apt-get install -y --no-install-recommends libgomp1 && rm -rf /var/lib/apt/lists/*"
+     }
+    ]
+   }
+  },
+  {
+   "project": "piixan-landing@main",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/piixan-landing@main",
+   "package_count": 393,
+   "findings": [
+    {
+     "id": "GHSA-ghv9-86vm-4v8m",
+     "aliases": [
+      "CVE-2026-137199"
+     ],
+     "severity": "CRITICAL",
+     "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-01T02:58:48Z"
+    },
+    {
+     "id": "GHSA-m6qr-m48x-3xhh",
+     "aliases": [
+      "CVE-2026-137198"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-04T00:14:09Z"
+    },
+    {
+     "id": "GHSA-w3gc-668g-rf8f",
+     "aliases": [
+      "CVE-2026-137197"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.8",
+      "7.1.1"
+     ],
+     "fix": "7.1.1",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-04T19:52:52Z"
+    }
+   ],
+   "infra": {
+    "images": [],
+    "nginx": [],
+    "terraform_providers": [],
+    "system_packages": []
+   }
+  },
+  {
+   "project": "preguntale-a-licha@main",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/preguntale-a-licha@main",
+   "package_count": 552,
+   "findings": [
+    {
+     "id": "GHSA-ghv9-86vm-4v8m",
+     "aliases": [
+      "CVE-2026-137199"
+     ],
+     "severity": "CRITICAL",
+     "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-01T02:58:48Z"
+    },
+    {
+     "id": "GHSA-37g9-w4hg-h9qr",
+     "aliases": [
+      "CVE-2026-140009"
+     ],
+     "severity": "HIGH",
+     "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+     "ecosystem": "npm",
+     "package": "ws",
+     "version": "7.5.13",
+     "fixed": [
+      "5.2.8",
+      "6.2.7",
+      "7.5.14",
+      "8.23.0"
+     ],
+     "fix": "7.5.14",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-01T18:12:48Z"
+    },
+    {
+     "id": "GHSA-m6qr-m48x-3xhh",
+     "aliases": [
+      "CVE-2026-137198"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-04T00:14:09Z"
+    },
+    {
+     "id": "GHSA-w3gc-668g-rf8f",
+     "aliases": [
+      "CVE-2026-137197"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.8",
+      "7.1.1"
+     ],
+     "fix": "7.1.1",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-04T19:52:52Z"
+    },
+    {
+     "id": "GHSA-rwwr-mcmf-whxp",
+     "aliases": [
+      "CVE-2026-124078"
+     ],
+     "severity": "HIGH",
+     "summary": "plist has uncontrolled recursion in its binary property-list parser",
+     "ecosystem": "npm",
+     "package": "plist",
+     "version": "3.1.1",
+     "fixed": [
+      "5.0.1"
+     ],
+     "fix": "5.0.1",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-11-06T21:31:32Z"
+    },
+    {
+     "id": "GHSA-37g9-w4hg-h9qr",
+     "aliases": [
+      "CVE-2026-140009"
+     ],
+     "severity": "HIGH",
+     "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+     "ecosystem": "npm",
+     "package": "ws",
+     "version": "8.21.3",
+     "fixed": [
+      "5.2.8",
+      "6.2.7",
+      "7.5.14",
+      "8.23.0"
+     ],
+     "fix": "8.23.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-01T18:12:48Z"
+    },
+    {
+     "id": "GHSA-rfgr-cjwv-66j6",
+     "aliases": [
+      "CVE-2026-137201"
+     ],
+     "severity": "MEDIUM",
+     "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+     "ecosystem": "npm",
+     "package": "semver",
+     "version": "6.3.1",
+     "fixed": [
+      "5.7.3",
+      "6.3.2",
+      "7.8.6"
+     ],
+     "fix": "6.3.2",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-15T21:16:58Z"
+    },
+    {
+     "id": "GHSA-c859-jr93-m5j4",
+     "aliases": [
+      "CVE-2026-140006"
+     ],
+     "severity": "MEDIUM",
+     "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
+     "ecosystem": "npm",
+     "package": "minimatch",
+     "version": "10.2.6",
+     "fixed": [
+      "11.0.8"
+     ],
+     "fix": "11.0.8",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-01T18:06:47Z"
+    },
+    {
+     "id": "GHSA-g3hv-75wg-m249",
+     "aliases": [
+      "CVE-2026-118764"
+     ],
+     "severity": "MEDIUM",
+     "summary": "minimatch has potential denial of service via globparts amplification",
+     "ecosystem": "npm",
+     "package": "minimatch",
+     "version": "10.2.6",
+     "fixed": [
+      "11.0.1"
+     ],
+     "fix": "11.0.1",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-10-30T23:09:55Z"
+    },
+    {
+     "id": "GHSA-rfgr-cjwv-66j6",
+     "aliases": [
+      "CVE-2026-137201"
+     ],
+     "severity": "MEDIUM",
+     "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+     "ecosystem": "npm",
+     "package": "semver",
+     "version": "7.8.5",
+     "fixed": [
+      "5.7.3",
+      "6.3.2",
+      "7.8.6"
+     ],
+     "fix": "7.8.6",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-15T21:16:58Z"
+    },
+    {
+     "id": "GHSA-6jpm-p5cq-9q44",
+     "aliases": [
+      "CVE-2026-140012"
+     ],
+     "severity": "MEDIUM",
+     "summary": "Terser: Input sourcemap sourcesContent leaks, revealing input source code",
+     "ecosystem": "npm",
+     "package": "terser",
+     "version": "5.51.2",
+     "fixed": [
+      "4.8.2",
+      "5.51.3"
+     ],
+     "fix": "5.51.3",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-01T18:35:11Z"
+    }
+   ],
+   "infra": {
+    "images": [],
+    "nginx": [],
+    "terraform_providers": [],
+    "system_packages": []
+   }
+  },
+  {
+   "project": "rejovi-admin@dev",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/rejovi-admin@dev",
+   "package_count": 461,
+   "findings": [
+    {
+     "id": "GHSA-ghv9-86vm-4v8m",
+     "aliases": [
+      "CVE-2026-137199"
+     ],
+     "severity": "CRITICAL",
+     "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-01T02:58:48Z"
+    },
+    {
+     "id": "GHSA-m6qr-m48x-3xhh",
+     "aliases": [
+      "CVE-2026-137198"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-04T00:14:09Z"
+    },
+    {
+     "id": "GHSA-w3gc-668g-rf8f",
+     "aliases": [
+      "CVE-2026-137197"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.8",
+      "7.1.1"
+     ],
+     "fix": "7.1.1",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-04T19:52:52Z"
+    }
+   ],
+   "infra": {
+    "images": [],
+    "nginx": [
+     {
+      "file": "deploy/nginx/admin.rejovi.com.conf",
+      "http2_lines": []
+     },
+     {
+      "file": "deploy/nginx/default.conf",
+      "http2_lines": []
+     },
+     {
+      "file": "deploy/nginx/dev-admin.rejovi.com.conf",
+      "http2_lines": []
+     }
+    ],
+    "terraform_providers": [],
+    "system_packages": [
+     {
+      "file": "deploy/provision.sh",
+      "cmd": "apt-get install -yq git nginx certbot python3-certbot-nginx ufw unattended-upgrades curl ca-certificates"
+     },
+     {
+      "file": "deploy/provision.sh",
+      "cmd": "apt-get install -yq nodejs"
+     }
+    ]
+   }
+  },
+  {
+   "project": "rejovi-admin@main",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/rejovi-admin@main",
+   "package_count": 461,
+   "findings": [
+    {
+     "id": "GHSA-ghv9-86vm-4v8m",
+     "aliases": [
+      "CVE-2026-137199"
+     ],
+     "severity": "CRITICAL",
+     "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-01T02:58:48Z"
+    },
+    {
+     "id": "GHSA-m6qr-m48x-3xhh",
+     "aliases": [
+      "CVE-2026-137198"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-04T00:14:09Z"
+    },
+    {
+     "id": "GHSA-w3gc-668g-rf8f",
+     "aliases": [
+      "CVE-2026-137197"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.8",
+      "7.1.1"
+     ],
+     "fix": "7.1.1",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-04T19:52:52Z"
+    }
+   ],
+   "infra": {
+    "images": [],
+    "nginx": [
+     {
+      "file": "deploy/nginx/admin.rejovi.com.conf",
+      "http2_lines": []
+     },
+     {
+      "file": "deploy/nginx/default.conf",
+      "http2_lines": []
+     },
+     {
+      "file": "deploy/nginx/dev-admin.rejovi.com.conf",
+      "http2_lines": []
+     }
+    ],
+    "terraform_providers": [],
+    "system_packages": [
+     {
+      "file": "deploy/provision.sh",
+      "cmd": "apt-get install -yq git nginx certbot python3-certbot-nginx ufw unattended-upgrades curl ca-certificates"
+     },
+     {
+      "file": "deploy/provision.sh",
+      "cmd": "apt-get install -yq nodejs"
+     }
+    ]
+   }
+  },
+  {
+   "project": "storikoo@dev",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/storikoo@dev",
+   "package_count": 209,
+   "findings": [
+    {
+     "id": "GHSA-5gmw-xhrv-c9v3",
+     "aliases": [
+      "CVE-2026-104848"
+     ],
+     "severity": "CRITICAL",
+     "summary": "Tinypool: Prototype Pollution gadget in worker options leads to Remote Code Execution",
+     "ecosystem": "npm",
+     "package": "tinypool",
+     "version": "1.1.1",
+     "fixed": [
+      "2.1.1"
+     ],
+     "fix": "2.1.1",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-10-05T22:50:01Z"
+    },
+    {
+     "id": "GHSA-85c8-ppgw-ccpr",
+     "aliases": [
+      "CVE-2026-104849"
+     ],
+     "severity": "CRITICAL",
+     "summary": "Tinypool: Prototype Pollution Gadget to RCE in run() options",
+     "ecosystem": "npm",
+     "package": "tinypool",
+     "version": "1.1.1",
+     "fixed": [
+      "2.1.2"
+     ],
+     "fix": "2.1.2",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-10-05T22:49:52Z"
+    },
+    {
+     "id": "GHSA-82fw-gwwq-j7x9",
+     "aliases": [
+      "CVE-2026-84373"
+     ],
+     "severity": "MEDIUM",
+     "summary": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+     "ecosystem": "npm",
+     "package": "@vitest/mocker",
+     "version": "3.2.7",
+     "fixed": [
+      "4.1.11",
+      "5.0.0-rc.2"
+     ],
+     "fix": "4.1.11",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-09-08T20:46:45Z"
+    },
+    {
+     "id": "GHSA-qxg6-89mg-rqv8",
+     "aliases": [
+      "CVE-2026-112949"
+     ],
+     "severity": "MEDIUM",
+     "summary": "Vitest: Code injection via unauthenticated manual mock registration",
+     "ecosystem": "npm",
+     "package": "@vitest/mocker",
+     "version": "3.2.7",
+     "fixed": [
+      "4.1.12",
+      "5.0.3"
+     ],
+     "fix": "4.1.12",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-10-21T19:54:26Z"
+    },
+    {
+     "id": "GHSA-82fw-gwwq-j7x9",
+     "aliases": [
+      "CVE-2026-84373"
+     ],
+     "severity": "MEDIUM",
+     "summary": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+     "ecosystem": "npm",
+     "package": "vitest",
+     "version": "3.2.7",
+     "fixed": [
+      "4.1.11",
+      "5.0.0-rc.2"
+     ],
+     "fix": "4.1.11",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-09-08T20:46:45Z"
+    }
+   ],
+   "infra": {
+    "images": [],
+    "nginx": [
+     {
+      "file": "deploy/nginx/storikoo-staging.conf",
+      "http2_lines": []
+     },
+     {
+      "file": "deploy/nginx/storikoo-sitio.conf",
+      "http2_lines": []
+     }
+    ],
+    "terraform_providers": [],
+    "system_packages": []
+   }
+  },
+  {
+   "project": "storikoo@main",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/storikoo@main",
+   "package_count": 205,
+   "findings": [
+    {
+     "id": "GHSA-5gmw-xhrv-c9v3",
+     "aliases": [
+      "CVE-2026-104848"
+     ],
+     "severity": "CRITICAL",
+     "summary": "Tinypool: Prototype Pollution gadget in worker options leads to Remote Code Execution",
+     "ecosystem": "npm",
+     "package": "tinypool",
+     "version": "1.1.1",
+     "fixed": [
+      "2.1.1"
+     ],
+     "fix": "2.1.1",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-10-05T22:50:01Z"
+    },
+    {
+     "id": "GHSA-85c8-ppgw-ccpr",
+     "aliases": [
+      "CVE-2026-104849"
+     ],
+     "severity": "CRITICAL",
+     "summary": "Tinypool: Prototype Pollution Gadget to RCE in run() options",
+     "ecosystem": "npm",
+     "package": "tinypool",
+     "version": "1.1.1",
+     "fixed": [
+      "2.1.2"
+     ],
+     "fix": "2.1.2",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-10-05T22:49:52Z"
+    },
+    {
+     "id": "GHSA-82fw-gwwq-j7x9",
+     "aliases": [
+      "CVE-2026-84373"
+     ],
+     "severity": "MEDIUM",
+     "summary": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+     "ecosystem": "npm",
+     "package": "@vitest/mocker",
+     "version": "3.2.7",
+     "fixed": [
+      "4.1.11",
+      "5.0.0-rc.2"
+     ],
+     "fix": "4.1.11",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-09-08T20:46:45Z"
+    },
+    {
+     "id": "GHSA-qxg6-89mg-rqv8",
+     "aliases": [
+      "CVE-2026-112949"
+     ],
+     "severity": "MEDIUM",
+     "summary": "Vitest: Code injection via unauthenticated manual mock registration",
+     "ecosystem": "npm",
+     "package": "@vitest/mocker",
+     "version": "3.2.7",
+     "fixed": [
+      "4.1.12",
+      "5.0.3"
+     ],
+     "fix": "4.1.12",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-10-21T19:54:26Z"
+    },
+    {
+     "id": "GHSA-82fw-gwwq-j7x9",
+     "aliases": [
+      "CVE-2026-84373"
+     ],
+     "severity": "MEDIUM",
+     "summary": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+     "ecosystem": "npm",
+     "package": "vitest",
+     "version": "3.2.7",
+     "fixed": [
+      "4.1.11",
+      "5.0.0-rc.2"
+     ],
+     "fix": "4.1.11",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-09-08T20:46:45Z"
+    }
+   ],
+   "infra": {
+    "images": [],
+    "nginx": [
+     {
+      "file": "deploy/nginx/storikoo-staging.conf",
+      "http2_lines": []
+     }
+    ],
+    "terraform_providers": [],
+    "system_packages": []
+   }
+  },
+  {
+   "project": "torneospro-web@fix_contacto-whatsapp-form",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/torneospro-web@fix_contacto-whatsapp-form",
+   "package_count": 358,
+   "findings": [
+    {
+     "id": "GHSA-42h4-gpjh-8xhf",
+     "aliases": [
+      "CVE-2026-145165"
+     ],
+     "severity": "HIGH",
+     "summary": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T18:50:56Z"
+    },
+    {
+     "id": "GHSA-67qx-9g9r-35qr",
+     "aliases": [
+      "CVE-2026-145164"
+     ],
+     "severity": "HIGH",
+     "summary": "domutils: Nested feed items multiply media objects in getFeed()",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T19:48:52Z"
+    },
+    {
+     "id": "GHSA-2xp8-p559-r942",
+     "aliases": [
+      "CVE-2026-141400"
+     ],
+     "severity": "MEDIUM",
+     "summary": "css-what: Deeply nested selectors overflow the parser call stack",
+     "ecosystem": "npm",
+     "package": "css-what",
+     "version": "7.0.0",
+     "fixed": [
+      "8.1.0"
+     ],
+     "fix": "8.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-10T00:04:17Z"
+    },
+    {
+     "id": "GHSA-4x64-245j-54h4",
+     "aliases": [
+      "CVE-2026-141401"
+     ],
+     "severity": "MEDIUM",
+     "summary": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+     "ecosystem": "npm",
+     "package": "css-what",
+     "version": "7.0.0",
+     "fixed": [
+      "8.1.0"
+     ],
+     "fix": "8.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-10T00:04:39Z"
+    },
+    {
+     "id": "GHSA-9j36-46c5-8qff",
+     "aliases": [
+      "CVE-2026-141399"
+     ],
+     "severity": "MEDIUM",
+     "summary": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+     "ecosystem": "npm",
+     "package": "css-what",
+     "version": "7.0.0",
+     "fixed": [
+      "8.1.0"
+     ],
+     "fix": "8.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-10T00:04:02Z"
+    },
+    {
+     "id": "GHSA-5pwf-qwq7-cwxj",
+     "aliases": [
+      "CVE-2026-145166"
+     ],
+     "severity": "MEDIUM",
+     "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T18:48:50Z"
+    },
+    {
+     "id": "GHSA-f3vc-4w2g-4762",
+     "aliases": [
+      "CVE-2026-145167"
+     ],
+     "severity": "MEDIUM",
+     "summary": "domutils: Deeply nested documents overflow the call stack during text extraction",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T18:49:00Z"
+    },
+    {
+     "id": "GHSA-pvqx-4ghw-x6gp",
+     "aliases": [
+      "CVE-2026-145158"
+     ],
+     "severity": "MEDIUM",
+     "summary": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T18:48:30Z"
+    },
+    {
+     "id": "GHSA-qx47-vpjg-465w",
+     "aliases": [
+      "CVE-2026-145168"
+     ],
+     "severity": "MEDIUM",
+     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T18:49:10Z"
+    }
+   ],
+   "infra": {
+    "images": [],
+    "nginx": [],
+    "terraform_providers": [],
+    "system_packages": []
+   }
+  },
+  {
+   "project": "torneospro-web@main",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/torneospro-web@main",
+   "package_count": 358,
+   "findings": [
+    {
+     "id": "GHSA-42h4-gpjh-8xhf",
+     "aliases": [
+      "CVE-2026-145165"
+     ],
+     "severity": "HIGH",
+     "summary": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T18:50:56Z"
+    },
+    {
+     "id": "GHSA-67qx-9g9r-35qr",
+     "aliases": [
+      "CVE-2026-145164"
+     ],
+     "severity": "HIGH",
+     "summary": "domutils: Nested feed items multiply media objects in getFeed()",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T19:48:52Z"
+    },
+    {
+     "id": "GHSA-2xp8-p559-r942",
+     "aliases": [
+      "CVE-2026-141400"
+     ],
+     "severity": "MEDIUM",
+     "summary": "css-what: Deeply nested selectors overflow the parser call stack",
+     "ecosystem": "npm",
+     "package": "css-what",
+     "version": "7.0.0",
+     "fixed": [
+      "8.1.0"
+     ],
+     "fix": "8.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-10T00:04:17Z"
+    },
+    {
+     "id": "GHSA-4x64-245j-54h4",
+     "aliases": [
+      "CVE-2026-141401"
+     ],
+     "severity": "MEDIUM",
+     "summary": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+     "ecosystem": "npm",
+     "package": "css-what",
+     "version": "7.0.0",
+     "fixed": [
+      "8.1.0"
+     ],
+     "fix": "8.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-10T00:04:39Z"
+    },
+    {
+     "id": "GHSA-9j36-46c5-8qff",
+     "aliases": [
+      "CVE-2026-141399"
+     ],
+     "severity": "MEDIUM",
+     "summary": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+     "ecosystem": "npm",
+     "package": "css-what",
+     "version": "7.0.0",
+     "fixed": [
+      "8.1.0"
+     ],
+     "fix": "8.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-10T00:04:02Z"
+    },
+    {
+     "id": "GHSA-5pwf-qwq7-cwxj",
+     "aliases": [
+      "CVE-2026-145166"
+     ],
+     "severity": "MEDIUM",
+     "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T18:48:50Z"
+    },
+    {
+     "id": "GHSA-f3vc-4w2g-4762",
+     "aliases": [
+      "CVE-2026-145167"
+     ],
+     "severity": "MEDIUM",
+     "summary": "domutils: Deeply nested documents overflow the call stack during text extraction",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T18:49:00Z"
+    },
+    {
+     "id": "GHSA-pvqx-4ghw-x6gp",
+     "aliases": [
+      "CVE-2026-145158"
+     ],
+     "severity": "MEDIUM",
+     "summary": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T18:48:30Z"
+    },
+    {
+     "id": "GHSA-qx47-vpjg-465w",
+     "aliases": [
+      "CVE-2026-145168"
+     ],
+     "severity": "MEDIUM",
+     "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "ecosystem": "npm",
+     "package": "domutils",
+     "version": "3.2.2",
+     "fixed": [
+      "4.1.0"
+     ],
+     "fix": "4.1.0",
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-22T18:49:10Z"
+    }
+   ],
+   "infra": {
+    "images": [],
+    "nginx": [],
+    "terraform_providers": [],
+    "system_packages": []
+   }
+  },
+  {
+   "project": "torneospro@dev",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/torneospro@dev",
+   "package_count": 512,
+   "findings": [
+    {
+     "id": "GHSA-ghv9-86vm-4v8m",
+     "aliases": [
+      "CVE-2026-137199"
+     ],
+     "severity": "CRITICAL",
+     "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-01T02:58:48Z"
+    },
+    {
+     "id": "GHSA-m6qr-m48x-3xhh",
+     "aliases": [
+      "CVE-2026-137198"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-04T00:14:09Z"
+    },
+    {
+     "id": "GHSA-w3gc-668g-rf8f",
+     "aliases": [
+      "CVE-2026-137197"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.8",
+      "7.1.1"
+     ],
+     "fix": "7.1.1",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-04T19:52:52Z"
+    },
+    {
+     "id": "GHSA-4r6h-8v6p-xvw6",
+     "aliases": [
+      "CVE-2023-30533"
+     ],
+     "severity": "HIGH",
+     "summary": "Prototype Pollution in sheetJS",
+     "ecosystem": "npm",
+     "package": "xlsx",
+     "version": "0.20.3",
+     "fixed": [],
+     "fix": null,
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2023-04-24T09:30:19Z"
+    },
+    {
+     "id": "GHSA-5pgg-2g8v-p4x9",
+     "aliases": [
+      "CVE-2024-22363"
+     ],
+     "severity": "HIGH",
+     "summary": "SheetJS Regular Expression Denial of Service (ReDoS)",
+     "ecosystem": "npm",
+     "package": "xlsx",
+     "version": "0.20.3",
+     "fixed": [],
+     "fix": null,
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2024-04-05T06:30:46Z"
+    }
+   ],
+   "infra": {
+    "images": [],
+    "nginx": [],
+    "terraform_providers": [],
+    "system_packages": []
+   }
+  },
+  {
+   "project": "torneospro@main",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/torneospro@main",
+   "package_count": 512,
+   "findings": [
+    {
+     "id": "GHSA-ghv9-86vm-4v8m",
+     "aliases": [
+      "CVE-2026-137199"
+     ],
+     "severity": "CRITICAL",
+     "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-01T02:58:48Z"
+    },
+    {
+     "id": "GHSA-m6qr-m48x-3xhh",
+     "aliases": [
+      "CVE-2026-137198"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-04T00:14:09Z"
+    },
+    {
+     "id": "GHSA-w3gc-668g-rf8f",
+     "aliases": [
+      "CVE-2026-137197"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.8",
+      "7.1.1"
+     ],
+     "fix": "7.1.1",
+     "dev_only": true,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2026-12-04T19:52:52Z"
+    },
+    {
+     "id": "GHSA-4r6h-8v6p-xvw6",
+     "aliases": [
+      "CVE-2023-30533"
+     ],
+     "severity": "HIGH",
+     "summary": "Prototype Pollution in sheetJS",
+     "ecosystem": "npm",
+     "package": "xlsx",
+     "version": "0.20.3",
+     "fixed": [],
+     "fix": null,
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2023-04-24T09:30:19Z"
+    },
+    {
+     "id": "GHSA-5pgg-2g8v-p4x9",
+     "aliases": [
+      "CVE-2024-22363"
+     ],
+     "severity": "HIGH",
+     "summary": "SheetJS Regular Expression Denial of Service (ReDoS)",
+     "ecosystem": "npm",
+     "package": "xlsx",
+     "version": "0.20.3",
+     "fixed": [],
+     "fix": null,
+     "dev_only": false,
+     "files": [
+      "package-lock.json"
+     ],
+     "published": "2024-04-05T06:30:46Z"
+    }
+   ],
+   "infra": {
+    "images": [],
+    "nginx": [],
+    "terraform_providers": [],
+    "system_packages": []
+   }
+  },
+  {
+   "project": "tracpeak-greenfield@dev",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/tracpeak-greenfield@dev",
+   "package_count": 779,
+   "findings": [
+    {
+     "id": "GHSA-ghv9-86vm-4v8m",
+     "aliases": [
+      "CVE-2026-137199"
+     ],
+     "severity": "CRITICAL",
+     "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "ui/package-lock.json"
+     ],
+     "published": "2026-12-01T02:58:48Z"
+    },
+    {
+     "id": "GHSA-m6qr-m48x-3xhh",
+     "aliases": [
+      "CVE-2026-137198"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "ui/package-lock.json"
+     ],
+     "published": "2026-12-04T00:14:09Z"
+    },
+    {
+     "id": "GHSA-w3gc-668g-rf8f",
+     "aliases": [
+      "CVE-2026-137197"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.8",
+      "7.1.1"
+     ],
+     "fix": "7.1.1",
+     "dev_only": true,
+     "files": [
+      "ui/package-lock.json"
+     ],
+     "published": "2026-12-04T19:52:52Z"
+    },
+    {
+     "id": "GHSA-rfgr-cjwv-66j6",
+     "aliases": [
+      "CVE-2026-137201"
+     ],
+     "severity": "MEDIUM",
+     "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+     "ecosystem": "npm",
+     "package": "semver",
+     "version": "6.3.1",
+     "fixed": [
+      "5.7.3",
+      "6.3.2",
+      "7.8.6"
+     ],
+     "fix": "6.3.2",
+     "dev_only": true,
+     "files": [
+      "ui/package-lock.json"
+     ],
+     "published": "2026-12-15T21:16:58Z"
+    },
+    {
+     "id": "GO-2026-7051",
+     "aliases": [
+      "BIT-golang-2026-97044",
+      "CVE-2026-97044"
+     ],
+     "severity": "UNKNOWN",
+     "summary": "Excessive CPU consumption in IDNA processing in net/http",
+     "ecosystem": "Go",
+     "package": "golang.org/x/net",
+     "version": "v0.63.0",
+     "fixed": [
+      "0.64.0"
+     ],
+     "fix": "0.64.0",
+     "dev_only": null,
+     "files": [
+      "services/analytics/go.mod",
+      "services/api/go.mod",
+      "services/notify/go.mod",
+      "services/pos/go.mod",
+      "services/wallet/go.mod"
+     ],
+     "published": "2026-12-08T23:02:11Z"
+    },
+    {
+     "id": "GO-2026-7052",
+     "aliases": [
+      "BIT-golang-2026-97047",
+      "CVE-2026-97047"
+     ],
+     "severity": "UNKNOWN",
+     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+     "ecosystem": "Go",
+     "package": "golang.org/x/net",
+     "version": "v0.63.0",
+     "fixed": [
+      "0.64.0"
+     ],
+     "fix": "0.64.0",
+     "dev_only": null,
+     "files": [
+      "services/analytics/go.mod",
+      "services/api/go.mod",
+      "services/notify/go.mod",
+      "services/pos/go.mod",
+      "services/wallet/go.mod"
+     ],
+     "published": "2026-12-08T23:02:11Z"
+    },
+    {
+     "id": "GO-2026-6824",
+     "aliases": [
+      "CVE-2026-118681",
+      "GHSA-rqrp-8cg2-5958"
+     ],
+     "severity": "UNKNOWN",
+     "summary": "Route context mutation in SupressNotFound middleware in github.com/go-chi/chi",
+     "ecosystem": "Go",
+     "package": "github.com/go-chi/chi/v5",
+     "version": "v5.4.0",
+     "fixed": [
+      "5.5.0"
+     ],
+     "fix": "5.5.0",
+     "dev_only": null,
+     "files": [
+      "services/analytics/go.mod",
+      "services/api/go.mod",
+      "services/pos/go.mod",
+      "services/wallet/go.mod"
+     ],
+     "published": "2026-12-09T23:02:18Z"
+    }
+   ],
+   "infra": {
+    "images": [
+     {
+      "file": "docker-compose.dev.yml",
+      "image": "nats:2.10-alpine"
+     },
+     {
+      "file": "docker-compose.dev.yml",
+      "image": "liquibase/liquibase:4.29"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "postgres:16-alpine"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "nats:2.10-alpine"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "docker.dragonflydb.io/dragonflydb/dragonfly:v1.37.2"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "hashicorp/vault:1.17"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "minio/minio:latest"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "minio/mc:latest"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "temporalio/auto-setup:1.24"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "temporalio/ui:2.26.2"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "liquibase/liquibase:4.29"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "clickhouse/clickhouse-server:24.3-alpine"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "otel/opentelemetry-collector-contrib:0.104.0"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "grafana/tempo:2.5.0"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "prom/prometheus:v2.53.0"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "grafana/loki:3.1.0"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "grafana/promtail:3.1.0"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "grafana/grafana:11.1.0"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "postgres:16-alpine"
+     },
+     {
+      "file": "docker-compose.prod.yml",
+      "image": "caddy:2.8-alpine"
+     },
+     {
+      "file": "ui/Dockerfile",
+      "image": "node:24.22.1-alpine"
+     },
+     {
+      "file": "ui/Dockerfile",
+      "image": "node:24.22.1-alpine"
+     },
+     {
+      "file": "ui/Dockerfile",
+      "image": "node:24.22.1-alpine"
+     },
+     {
+      "file": "services/notify/Dockerfile",
+      "image": "golang:1.26-alpine"
+     },
+     {
+      "file": "services/notify/Dockerfile",
+      "image": "gcr.io/distroless/static:nonroot"
+     },
+     {
+      "file": "services/api/Dockerfile",
+      "image": "golang:1.26-alpine"
+     },
+     {
+      "file": "services/api/Dockerfile",
+      "image": "gcr.io/distroless/static:nonroot"
+     },
+     {
+      "file": "services/wallet/Dockerfile",
+      "image": "golang:1.26-alpine"
+     },
+     {
+      "file": "services/wallet/Dockerfile",
+      "image": "gcr.io/distroless/static:nonroot"
+     },
+     {
+      "file": "services/analytics/Dockerfile",
+      "image": "golang:1.26-alpine"
+     },
+     {
+      "file": "services/analytics/Dockerfile",
+      "image": "gcr.io/distroless/static:nonroot"
+     }
+    ],
+    "nginx": [],
+    "terraform_providers": [],
+    "system_packages": [
+     {
+      "file": "docker-compose.yml",
+      "cmd": "apk add --no-cache curl bash > /dev/null 2>&1"
+     },
+     {
+      "file": "scripts/server-setup.sh",
+      "cmd": "apt-get install -y -qq curl git ufw htop"
+     }
+    ],
+    "go_directive": [
+     {
+      "file": "services/notify/go.mod",
+      "go": "1.26.1"
+     },
+     {
+      "file": "services/api/go.mod",
+      "go": "1.26.1"
+     },
+     {
+      "file": "services/wallet/go.mod",
+      "go": "1.26.1"
+     },
+     {
+      "file": "services/pos/go.mod",
+      "go": "1.26.1"
+     },
+     {
+      "file": "services/analytics/go.mod",
+      "go": "1.26.1"
+     }
+    ]
+   }
+  },
+  {
+   "project": "tracpeak-greenfield@main",
+   "path": "/tmp/claude-0/s/849206403110/scratchpad/scan9/tracpeak-greenfield@main",
+   "package_count": 779,
+   "findings": [
+    {
+     "id": "GHSA-ghv9-86vm-4v8m",
+     "aliases": [
+      "CVE-2026-137199"
+     ],
+     "severity": "CRITICAL",
+     "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "ui/package-lock.json"
+     ],
+     "published": "2026-12-01T02:58:48Z"
+    },
+    {
+     "id": "GHSA-m6qr-m48x-3xhh",
+     "aliases": [
+      "CVE-2026-137198"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.7",
+      "7.1.0"
+     ],
+     "fix": "7.1.0",
+     "dev_only": true,
+     "files": [
+      "ui/package-lock.json"
+     ],
+     "published": "2026-12-04T00:14:09Z"
+    },
+    {
+     "id": "GHSA-w3gc-668g-rf8f",
+     "aliases": [
+      "CVE-2026-137197"
+     ],
+     "severity": "HIGH",
+     "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+     "ecosystem": "npm",
+     "package": "cross-spawn",
+     "version": "7.0.6",
+     "fixed": [
+      "6.0.8",
+      "7.1.1"
+     ],
+     "fix": "7.1.1",
+     "dev_only": true,
+     "files": [
+      "ui/package-lock.json"
+     ],
+     "published": "2026-12-04T19:52:52Z"
+    },
+    {
+     "id": "GHSA-rfgr-cjwv-66j6",
+     "aliases": [
+      "CVE-2026-137201"
+     ],
+     "severity": "MEDIUM",
+     "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+     "ecosystem": "npm",
+     "package": "semver",
+     "version": "6.3.1",
+     "fixed": [
+      "5.7.3",
+      "6.3.2",
+      "7.8.6"
+     ],
+     "fix": "6.3.2",
+     "dev_only": true,
+     "files": [
+      "ui/package-lock.json"
+     ],
+     "published": "2026-12-15T21:16:58Z"
+    },
+    {
+     "id": "GO-2026-7051",
+     "aliases": [
+      "BIT-golang-2026-97044",
+      "CVE-2026-97044"
+     ],
+     "severity": "UNKNOWN",
+     "summary": "Excessive CPU consumption in IDNA processing in net/http",
+     "ecosystem": "Go",
+     "package": "golang.org/x/net",
+     "version": "v0.63.0",
+     "fixed": [
+      "0.64.0"
+     ],
+     "fix": "0.64.0",
+     "dev_only": null,
+     "files": [
+      "services/analytics/go.mod",
+      "services/api/go.mod",
+      "services/notify/go.mod",
+      "services/pos/go.mod",
+      "services/wallet/go.mod"
+     ],
+     "published": "2026-12-08T23:02:11Z"
+    },
+    {
+     "id": "GO-2026-7052",
+     "aliases": [
+      "BIT-golang-2026-97047",
+      "CVE-2026-97047"
+     ],
+     "severity": "UNKNOWN",
+     "summary": "Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil",
+     "ecosystem": "Go",
+     "package": "golang.org/x/net",
+     "version": "v0.63.0",
+     "fixed": [
+      "0.64.0"
+     ],
+     "fix": "0.64.0",
+     "dev_only": null,
+     "files": [
+      "services/analytics/go.mod",
+      "services/api/go.mod",
+      "services/notify/go.mod",
+      "services/pos/go.mod",
+      "services/wallet/go.mod"
+     ],
+     "published": "2026-12-08T23:02:11Z"
+    },
+    {
+     "id": "GO-2026-6824",
+     "aliases": [
+      "CVE-2026-118681",
+      "GHSA-rqrp-8cg2-5958"
+     ],
+     "severity": "UNKNOWN",
+     "summary": "Route context mutation in SupressNotFound middleware in github.com/go-chi/chi",
+     "ecosystem": "Go",
+     "package": "github.com/go-chi/chi/v5",
+     "version": "v5.4.0",
+     "fixed": [
+      "5.5.0"
+     ],
+     "fix": "5.5.0",
+     "dev_only": null,
+     "files": [
+      "services/analytics/go.mod",
+      "services/api/go.mod",
+      "services/pos/go.mod",
+      "services/wallet/go.mod"
+     ],
+     "published": "2026-12-09T23:02:18Z"
+    }
+   ],
+   "infra": {
+    "images": [
+     {
+      "file": "docker-compose.dev.yml",
+      "image": "nats:2.10-alpine"
+     },
+     {
+      "file": "docker-compose.dev.yml",
+      "image": "liquibase/liquibase:4.29"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "postgres:16-alpine"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "nats:2.10-alpine"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "docker.dragonflydb.io/dragonflydb/dragonfly:v1.37.2"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "hashicorp/vault:1.17"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "minio/minio:latest"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "minio/mc:latest"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "temporalio/auto-setup:1.24"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "temporalio/ui:2.26.2"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "liquibase/liquibase:4.29"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "clickhouse/clickhouse-server:24.3-alpine"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "otel/opentelemetry-collector-contrib:0.104.0"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "grafana/tempo:2.5.0"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "prom/prometheus:v2.53.0"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "grafana/loki:3.1.0"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "grafana/promtail:3.1.0"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "grafana/grafana:11.1.0"
+     },
+     {
+      "file": "docker-compose.yml",
+      "image": "postgres:16-alpine"
+     },
+     {
+      "file": "docker-compose.prod.yml",
+      "image": "caddy:2.8-alpine"
+     },
+     {
+      "file": "ui/Dockerfile",
+      "image": "node:24.22.1-alpine"
+     },
+     {
+      "file": "ui/Dockerfile",
+      "image": "node:24.22.1-alpine"
+     },
+     {
+      "file": "ui/Dockerfile",
+      "image": "node:24.22.1-alpine"
+     },
+     {
+      "file": "services/notify/Dockerfile",
+      "image": "golang:1.26-alpine"
+     },
+     {
+      "file": "services/notify/Dockerfile",
+      "image": "gcr.io/distroless/static:nonroot"
+     },
+     {
+      "file": "services/api/Dockerfile",
+      "image": "golang:1.26-alpine"
+     },
+     {
+      "file": "services/api/Dockerfile",
+      "image": "gcr.io/distroless/static:nonroot"
+     },
+     {
+      "file": "services/wallet/Dockerfile",
+      "image": "golang:1.26-alpine"
+     },
+     {
+      "file": "services/wallet/Dockerfile",
+      "image": "gcr.io/distroless/static:nonroot"
+     },
+     {
+      "file": "services/analytics/Dockerfile",
+      "image": "golang:1.26-alpine"
+     },
+     {
+      "file": "services/analytics/Dockerfile",
+      "image": "gcr.io/distroless/static:nonroot"
+     }
+    ],
+    "nginx": [],
+    "terraform_providers": [],
+    "system_packages": [
+     {
+      "file": "docker-compose.yml",
+      "cmd": "apk add --no-cache curl bash > /dev/null 2>&1"
+     },
+     {
+      "file": "scripts/server-setup.sh",
+      "cmd": "apt-get install -y -qq curl git ufw htop"
+     }
+    ],
+    "go_directive": [
+     {
+      "file": "services/notify/go.mod",
+      "go": "1.26.1"
+     },
+     {
+      "file": "services/api/go.mod",
+      "go": "1.26.1"
+     },
+     {
+      "file": "services/wallet/go.mod",
+      "go": "1.26.1"
+     },
+     {
+      "file": "services/pos/go.mod",
+      "go": "1.26.1"
+     },
+     {
+      "file": "services/analytics/go.mod",
+      "go": "1.26.1"
+     }
+    ]
+   }
+  }
+ ],
+ "infra_products": [
+  "caddy",
+  "certbot",
+  "clickhouse",
+  "docker",
+  "dragonfly",
+  "golang",
+  "grafana",
+  "liquibase",
+  "loki",
+  "minio",
+  "nats",
+  "nginx",
+  "node",
+  "nodejs",
+  "opentelemetry-collector-contrib",
+  "pm2",
+  "postgres",
+  "postgresql",
+  "prometheus",
+  "promtail",
+  "python",
+  "redis",
+  "systemd",
+  "tempo",
+  "temporal",
+  "traefik",
+  "vault"
+ ],
+ "recent_infra_cves": {
+  "clickhouse": [
+   {
+    "id": "CVE-2026-156530",
+    "score": 9.4,
+    "severity": "CRITICAL",
+    "published": "2026-12-21T15:38:29.290",
+    "description": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under allowlisted method names to reach the host Function, executing commands and reading worker database, ClickHouse and Redis credentials.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156531",
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "published": "2026-12-21T15:38:30.440",
+    "description": "OpenPanel before 3.38.2 contains a sensitive information exposure vulnerability in its ingest pipeline, which stores every query parameter, URL fragment, full external referrer, and outgoing link href from tracked pages in Kafka and ClickHouse without filtering. Any project member can query stored properties such as __query and __hash to obtain password-reset tokens, OAuth codes, access tokens, or payment session ids and hijack the corresponding accounts.",
+    "kev": false
+   }
+  ],
+  "docker": [
+   {
+    "id": "CVE-2026-156574",
+    "score": 7.2,
+    "severity": "HIGH",
+    "published": "2026-12-21T15:38:39.540",
+    "description": "Flowise through 3.1.4 contains a missing authorization vulnerability in the NVIDIA NIM router that allows low-privileged authenticated users to manage Docker containers because the routes lack checkPermission middleware. Attackers with any workspace role can list running containers, pull and start NIM images with chosen tags, ports and NGC API keys, and stop containers on the server's Docker daemon.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-155815",
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "published": "2026-12-21T19:18:57.693",
+    "description": "mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes caller-supplied Python to eval() and exec() in the server process with full builtins. When the HTTP transport is enabled, as it is by default in the project's Dockerfile with DNS rebinding protection disabled, any unauthenti",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-155957",
+    "score": 8.5,
+    "severity": "HIGH",
+    "published": "2026-12-21T19:18:58.580",
+    "description": "ZTNET is a self-hosted panel for managing ZeroTier controllers and Central accounts. Prior to version 0.8.6, the per-user setting `UserOptions.ztCentralApiUrl` can be written by any authenticated user through the tRPC mutation `auth.setZtApi`. The input is validated only as `z.string()`: there is no protocol, host, port, DNS resolution, or private-address check, and no role check. The value is then used verbatim as the base URL for server-side HTTP requests issued by `ping_api`, `network.getUser",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-70625",
+    "score": 9.2,
+    "severity": "CRITICAL",
+    "published": "2026-12-21T21:18:11.910",
+    "description": "Teable self-hosted 1.7.0 through 1.10.0, including release build release.2026-12-19T13-35-10Z.4428, contains an insecure default initialization vulnerability in the backend authentication configuration that allows unauthenticated remote attackers to forge valid authentication tokens. When neither BACKEND_JWT_SECRET nor SECRET_KEY is set, the backend signs and verifies JWTs with a built-in secret that is published in the project's public source code, and the instance starts with only a log warnin",
+    "kev": false
+   }
+  ],
+  "grafana": [
+   {
+    "id": "CVE-2026-110329",
+    "score": 4.6,
+    "severity": "MEDIUM",
+    "published": "2026-12-22T21:18:03.017",
+    "description": "The Grafana Plugin Frontend Sandbox could be escaped by a sandboxed plugin. The sandbox's interception of the DOM insertion methods append(), prepend(), before() and after() filtered only <iframe> elements and did not route <script> elements through the sandboxed loader the way appendChild() does. Because the sandbox intentionally exposes the live document.head element, a sandboxed (including unsigned) plugin could insert a <script> via document.head.append() and have it execute in the Grafana h",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-111023",
+    "score": 5.4,
+    "severity": "MEDIUM",
+    "published": "2026-12-22T21:18:03.413",
+    "description": "In Grafana's file provisioning feature, a user with the Organization Admin role could create a local repository on a directory outside the configured permitted_provisioning_paths, provided the directory name begins with a permitted path (for example /data/provisioning-other when /data/provisioning is permitted), and then list the files in that directory, read its Markdown and Grafana resource files, and create, modify or delete Grafana resource files in it (path traversal).",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-119063",
+    "score": 4.3,
+    "severity": "MEDIUM",
+    "published": "2026-12-22T21:18:04.410",
+    "description": "In Grafana's Git Sync provisioning feature, any signed-in user, including a Viewer, could learn whether paths exist on the Grafana host through the file move endpoint of a local repository created by an Org Admin, because the source path of the move was not checked to stay inside the repository root (path traversal).",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-130389",
+    "score": 7.6,
+    "severity": "HIGH",
+    "published": "2026-12-22T21:18:05.247",
+    "description": "An attacker without a Grafana account can craft an Explore link that runs JavaScript in the browser session of any signed-in user with Explore access who opens it, by placing markup in a Node Graph node icon (cross-site scripting).",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-142621",
+    "score": 9.2,
+    "severity": "CRITICAL",
+    "published": "2026-12-22T21:18:08.613",
+    "description": "A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process.\n\nSQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions a",
+    "kev": false
+   }
+  ],
+  "loki": [
+   {
+    "id": "CVE-2026-111019",
+    "score": 5.0,
+    "severity": "MEDIUM",
+    "published": "2026-12-22T21:18:03.220",
+    "description": "A user with Viewer permissions can make the Loki data source send requests, carrying the data source's credentials, to paths outside the Loki API on the configured backend host through the label suggestions resource, because the fix for CVE-2026-42129 did not cover that code path (path traversal).",
+    "kev": false
+   }
+  ],
+  "minio": [
+   {
+    "id": "CVE-2026-156782",
+    "score": 7.1,
+    "severity": "HIGH",
+    "published": "2026-12-21T18:20:26.340",
+    "description": "MinIO through RELEASE.2025-10-15T17-29-55Z contains a missing authorization vulnerability in PostPolicyBucketHandler that skips policy and IAM checks for x-minio-fanout-list destination keys. Authenticated attackers limited to a prefix or single object can submit an allowed top-level key and list denied keys to overwrite arbitrary objects in the bucket.",
+    "kev": false
+   }
+  ],
+  "nginx": [
+   {
+    "id": "CVE-2026-156548",
+    "score": 8.7,
+    "severity": "HIGH",
+    "published": "2026-12-21T15:38:34.023",
+    "description": "Nginx UI before 2.9.0 contains a missing authorization vulnerability in the cluster node proxy middleware that allows authenticated users to bypass secure-session step-up by sending an X-Node-ID header. Attackers without fresh OTP or passkey verification can invoke protected peer operations like configuration writes, nginx restart, and auto-backups that upload encrypted backups and decryption keys to attacker-chosen S3 endpoints.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-102738",
+    "score": 10.0,
+    "severity": "CRITICAL",
+    "published": "2026-12-22T21:18:02.463",
+    "description": "NPMplus is a fork of Nginx Proxy Manager with expanded features. In versions 2025-12-29-b1 up to but not including 2026-07-23-r1, inconsistent trailing slashes in the nginx alias for the local avatar cache allow an unauthenticated remote attacker to read files outside the cache but within its parent directory tree. These files can include JWT signing keys, the user database, and DNS provider credentials, if present. Version 2026-07-23-r1 fixes the issue.",
+    "kev": false
+   }
+  ],
+  "node": [
+   {
+    "id": "CVE-2026-140948",
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "published": "2026-12-21T15:35:57.360",
+    "description": "HCL AppScan Issue Gateway - NodeJS is affected by a Hard-coded Keys and Credentials vulnerability due to sensitive keys and credentials being embedded directly in its source code, which could allow an attacker to discover and misuse them to gain unauthorized access to application data, connected services, or the underlying system.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-155811",
+    "score": 4.8,
+    "severity": "MEDIUM",
+    "published": "2026-12-21T15:36:43.887",
+    "description": "Photo Gallery by 10Web before 1.8.51 contains a stored cross-site scripting vulnerability in the add-tags popup (action=addTags_bwg), where admin/views/AddTags.php echoes bwg_tag term names into the data-name HTML attribute and a text node without output encoding. Tag names are passed through sanitize_text_field() on save, which strips HTML tags but does not encode quote characters. An authenticated user with the manage_categories capability, such as an Editor, can create a gallery tag whose nam",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156548",
+    "score": 8.7,
+    "severity": "HIGH",
+    "published": "2026-12-21T15:38:34.023",
+    "description": "Nginx UI before 2.9.0 contains a missing authorization vulnerability in the cluster node proxy middleware that allows authenticated users to bypass secure-session step-up by sending an X-Node-ID header. Attackers without fresh OTP or passkey verification can invoke protected peer operations like configuration writes, nginx restart, and auto-backups that upload encrypted backups and decryption keys to attacker-chosen S3 endpoints.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156562",
+    "score": 7.1,
+    "severity": "HIGH",
+    "published": "2026-12-21T15:38:36.957",
+    "description": "Redis 8.0.0 through 8.12.2 contains a use-after-free vulnerability in Vector Sets RDB deserialization that accepts duplicate HNSW node IDs in serialized payloads. Authenticated attackers can RESTORE a crafted payload, remove a node with VREM, then dereference the stale link with VLINKS to crash the server.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156567",
+    "score": 6.0,
+    "severity": "MEDIUM",
+    "published": "2026-12-21T15:38:38.070",
+    "description": "langchain4j-aideepin before 3.34.0 contains an authorization bypass vulnerability that allows authenticated users to execute other users' private workflows via the POST /workflow/run/{wfUuid} endpoint. Attackers who know a workflow uuid can trigger the owner's HTTP, email, model and webhook nodes and receive output, including internal service responses, through the SSE stream.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156568",
+    "score": 8.8,
+    "severity": "HIGH",
+    "published": "2026-12-21T15:38:38.290",
+    "description": "Automattic node-canvas 4.0.0-rc1 through 4.0.0-rc5 contains a heap-based buffer overflow in the Context2d UTF-16 text buffer due to passing a byte size as code-unit capacity. Attackers supplying strings longer than 65535 UTF-16 code units to fillText, strokeText, or measureText can corrupt heap memory, crashing the process with possible memory disclosure or code execution.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156573",
+    "score": 6.9,
+    "severity": "MEDIUM",
+    "published": "2026-12-21T15:38:39.303",
+    "description": "Flowise through 3.1.4 contains a missing authorization vulnerability in the GET /api/v1/public-chatbotConfig/:id endpoint that returns chatflow data without checking isPublic. Unauthenticated attackers who know a non-public chatflow ID can retrieve its flowData node graph and inputs, exposing system prompts and other configuration.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156592",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-21T15:38:40.560",
+    "description": "Source review identified potential privilege escalation in StreamsHub Console Operator. A tenant-created Console can cause ServiceAccounts in its namespace to receive cluster-scoped permissions, including resource reads and Kafka changes. Optional or default-enabled monitoring paths can add node-proxy or cluster-monitoring access, and a chosen Route hostname can exercise broader operator authority.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156779",
+    "score": 8.7,
+    "severity": "HIGH",
+    "published": "2026-12-21T18:20:25.503",
+    "description": "bitmagnet 0.1.0 through 0.10.0 contains an improper quantity validation vulnerability in NodeAddr.UnmarshalBinary() that allocates a negative slice length without checking input holds at least two bytes. Unauthenticated remote attackers can send a single crafted bencoded datagram to the DHT port to trigger an unrecovered panic that terminates the process.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-114592",
+    "score": 8.1,
+    "severity": "HIGH",
+    "published": "2026-12-21T22:19:14.840",
+    "description": "The ISO-TP receive path in subsys/canbus/isotp/isotp.c reassembles consecutive frames (CF) into a chain of fixed-size net_buf fragments from isotp_rx_pool. When CF data does not fit in the active fragment, receive_add_mem() writes the remainder into the next fragment without checking that fragment's tailroom. net_buf_add_mem() only asserts on tailroom (unless CONFIG_NET_BUF_HARDENING is enabled), so with assertions disabled the copy writes past the fragment's data slot. The fragment's len then e",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-114593",
+    "score": 7.1,
+    "severity": "HIGH",
+    "published": "2026-12-21T22:19:15.060",
+    "description": "The ISO-TP receive path in subsys/canbus/isotp/isotp.c does not check that a Consecutive Frame (CF) actually contains its address-extension and PCI bytes. In process_cf(), a CF with a DLC of 0 (or 1 with extended addressing) makes can_dl - index negative. In the comparison against the uint32_t remaining length, that negative value converts to a large unsigned number, so the CF length check passes and data_len is set to the entire remaining message length.\n\nreceive_add_mem() then copies that many",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-115852",
+    "score": 6.4,
+    "severity": "MEDIUM",
+    "published": "2026-12-21T22:19:15.260",
+    "description": "The MAX32 USB device controller driver (drivers/usb/udc/udc_max32.c) obtains the next transfer buffer with udc_buf_peek(), which leaves the net_buf linked in the endpoint FIFO. When the vendor HAL refuses to arm the endpoint, udc_event_xfer_in() and udc_event_xfer_out() passed that still-queued buffer straight to udc_submit_ep_event() with -ECONNREFUSED without dequeuing it first. Submitting an endpoint event transfers ownership of the buffer to the USB device stack, which releases it (net_buf_u",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-115853",
+    "score": 7.6,
+    "severity": "HIGH",
+    "published": "2026-12-21T22:19:15.500",
+    "description": "net_if_add_tx_timestamp() in subsys/net/ip/net_if.c published the packet on tx_ts_queue before taking the reference that the TX timestamp thread later drops. net_tx_ts_thread() runs at K_PRIO_COOP(1), which is a higher priority than the networking RX/TX traffic-class threads, the gPTP thread and any application thread, and k_fifo_put() is a reschedule point, so the timestamp thread was switched in immediately and executed its net_pkt_unref() before the producer's net_pkt_ref() ran. The packet is",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-115860",
+    "score": 4.3,
+    "severity": "MEDIUM",
+    "published": "2026-12-21T22:19:18.270",
+    "description": "The extended advertising receive path of the Zephyr software Link Layer walked the fields announced by an extended header's flags byte before confirming that the header fitted the received PDU and was long enough to hold those fields. lll_scan_aux_setup() (subsys/bluetooth/controller/ll_sw/nordic/lll/lll_scan_aux.c), both ull_scan_aux_setup() implementations (subsys/bluetooth/controller/ll_sw/ull_scan_aux.c) and the HCI report builders ext_adv_data_get(), le_ext_adv_report() and le_per_adv_sync_",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156948",
+    "score": 5.1,
+    "severity": "MEDIUM",
+    "published": "2026-12-21T23:19:08.083",
+    "description": "Frappe ERPNext before 15.124.2 and 16.x before 16.53.0 contains a stored cross-site scripting vulnerability in the BOM Configurator tree onrender() handler, which interpolates node names unescaped into HTML. Authenticated users such as Manufacturing Users can name a BOM Creator document with a double quote and event handler attribute to execute JavaScript in other users' browsers.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156956",
+    "score": 8.7,
+    "severity": "HIGH",
+    "published": "2026-12-21T23:19:09.707",
+    "description": "Bowser 2.8.0 before 2.15.0 contains an inefficient regular expression complexity vulnerability in the Firefox on iPad rules of src/parser-os.js and src/parser-platforms.js. Unauthenticated attackers can send a User-Agent with Macintosh followed by many FxiOS tokens to Bowser.getParser() or Bowser.parse(), blocking the Node.js event loop for seconds.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-141131",
+    "score": 8.2,
+    "severity": "HIGH",
+    "published": "2026-12-22T08:19:01.387",
+    "description": "Allocation of Resources Without Limits or Throttling vulnerability in hackney_conn and hackney_altsvc in benoitc hackney allows an HTTP/2 server to exhaust the memory of the client node via a response with repeated Alt-Svc header fields.\n\nhackney starts the h2 connection without max_header_list_size, so the decoded header list of an HTTP/2 response has no limit. A header block that adds one alt-svc field to the HPACK dynamic table and then references it many times decodes to megabytes of field v",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-147783",
+    "score": 8.2,
+    "severity": "HIGH",
+    "published": "2026-12-22T08:19:02.867",
+    "description": "Improperly Controlled Sequential Memory Allocation vulnerability in hackney_ws in benoitc hackney allows a WebSocket server to exhaust the memory of the client node via empty non-final fragments. hackney_ws:parse_payload/9 and hackney_ws:parse_active_payload/8 keep each non-final fragment as one element of frag_buffer and count only its payload bytes against max_message_size. A fragment without payload adds an element and adds 0 to the count, so the limit is never reached, whatever its value.\n\nA",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-150083",
+    "score": 8.2,
+    "severity": "HIGH",
+    "published": "2026-12-22T08:19:03.110",
+    "description": "Inefficient Algorithmic Complexity vulnerability in hackney_altsvc in benoitc hackney allows an HTTP server to consume the CPU of the client node via an Alt-Svc response header of malformed entries. hackney_altsvc:parse_entries/2 checks that the parser made progress with Rest =:= Stripped, which compares the whole remaining header by content for each entry that starts with a non-token byte. The cost of a value such as !,!,!, grows with the square of its length.\n\nhackney_altsvc:parse_and_cache/3 ",
+    "kev": false
+   },
+   {
+    "id": "CVE-2017-20293",
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "published": "2026-12-22T11:18:21.043",
+    "description": "localeval before 15.3.0 contains a sandbox escape vulnerability in localeval() and the child.js message handler that allows attackers supplying evaluated code to break out of vm.runInNewContext(). Attackers can reach the host Function constructor through this.constructor.constructor, obtain the process object, and load child_process to execute operating system commands with Node.js process privileges.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2018-25446",
+    "score": 8.7,
+    "severity": "HIGH",
+    "published": "2026-12-22T11:18:24.147",
+    "description": "Servedir before 1.0.1 contains a path traversal vulnerability in lib/servedir.js that allows unauthenticated remote attackers to read files outside the served root directory. Attackers can send requests with plain or URL-encoded dot-dot-slash sequences, which are decoded and joined without validation, to read any file readable by the Node.js process.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2019-25787",
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "published": "2026-12-22T11:18:24.487",
+    "description": "require-node 1.1.5 before 1.3.4 and 2.0.0 before 2.0.4 contains a path traversal vulnerability in getModuleInstance() in index.js that allows unauthenticated attackers to load arbitrary modules. Attackers can send ../ sequences in the POST body module name to invoke exported functions with controlled arguments, executing commands as the Node.js process.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2019-25789",
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "published": "2026-12-22T11:18:25.317",
+    "description": "node-wifi before 2.0.12 contains an OS command injection vulnerability that allows attackers to execute operating system commands by supplying crafted ssid or password values to connect() or deleteConnection(). Attackers can close the quoted argument in nmcli, networksetup or netsh command strings run via child_process.exec() and append shell metacharacters to execute commands with Node.js process privileges.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2020-37292",
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "published": "2026-12-22T11:18:27.370",
+    "description": "git-tags-remote before 1.0.4 contains an OS command injection vulnerability in the lsRemoteTags() helper that allows attackers to execute commands by supplying a crafted repository argument to get() or latest(). Attackers can include shell metacharacters such as semicolons, backticks, or $() in the repository string passed to child_process.exec() to run operating system commands with Node.js process privileges.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2020-37293",
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "published": "2026-12-22T11:18:27.770",
+    "description": "Keymetrics vizion before 2.1.0 contains an OS command injection vulnerability in git.revert() that concatenates the revertTo() revision value into a git reset command. Attackers controlling the revision argument can inject shell metacharacters like semicolons, backticks, or $() to execute operating system commands with Node.js process privileges.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2021-48010",
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "published": "2026-12-22T11:18:28.120",
+    "description": "find-process 1.0.1 before 1.4.5 contains an OS command injection vulnerability in lib/find_process.js that allows attackers to execute shell commands through an unvalidated pid value. Attackers controlling the pid passed to find('pid', value) can inject shell metacharacters like semicolons, backticks or $() into the ps command to run commands with Node.js process privileges.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2021-48031",
+    "score": 6.9,
+    "severity": "MEDIUM",
+    "published": "2026-12-22T11:18:28.550",
+    "description": "rfc6902-ordered 0.1.0 before 11.1.1 contains a prototype pollution vulnerability in applyPatch() that allows attackers to modify Object.prototype via __proto__ path segments in add operations. Attackers controlling both the JSON Patch and the to document can inject properties through addToObjectAtIndex(), affecting every object in the Node.js process.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-146250",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:19:30.640",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ngpio: arizona: Fix firmware node reference count underflow\n\narizona_gpio_probe() attaches the parent MFD device's firmware node to\nthe child platform device using device_set_node() without taking a\nreference. On teardown, platform_device_release() drops a firmware node\nreference and removes any attached software node, underflowing the\nparent's reference count and prematurely tearing down a parent software\nnode.\n\nPass the parent",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-146251",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:19:30.790",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ngpio: tps65910: Fix firmware node reference count underflow\n\ntps65910_gpio_probe() attaches the parent MFD device's firmware node to\nthe child platform device using device_set_node() without taking a\nreference. On teardown, platform_device_release() drops a firmware node\nreference and removes any attached software node, underflowing the\nparent's reference count and prematurely tearing down a parent software\nnode.\n\nPass the pare",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-146283",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:19:34.533",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nselinux: do not cache permissive grants after enabling enforcing mode\n\nIn permissive mode avc_denied() allows a denied access and records the\ngrant in the AVC node via avc_update_node(AVC_CALLBACK_GRANT).  Enabling\nenforcing mode relies on the subsequent avc_ss_reset() to flush such\ngrants.  The enforcing check and the node update are not atomic though:\n\n  CPU A (permissive check)     CPU B (setenforce 1)  CPU C (same access)\n ",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-146314",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:19:38.300",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: cfg80211: initialize BSS nodes after failed rehash\n\ncfg80211_rehash_bss() removes the BSS from the rbtree before trying to\ninsert it under its new key. If insertion fails because another BSS has\nthe same key, the function removes the BSS from bss_list with\nlist_del().\n\nThe list node is then poisoned rather than initialized. As a result,\ncfg80211_unlink_bss() does not recognize the BSS as already unpublished\nand calls __cf",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-146367",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:19:44.840",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm/hmm: account for subpage offsets in device-private PMDs\n\nWhen a query starts inside a device-private PMD owned by\nrange->dev_private_owner, hmm_vma_handle_absent_pmd() still fills the PFN\narray from the folio's first page.  The returned PFNs therefore refer to\nearlier pages rather than the requested subrange.\n\nNouveau's GPU fault path can query one page of a device-private PMD at a\ntime.  Xe's SVM fault, prefetch and userptr",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-146390",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:19:48.073",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: avoid table_perturb overflow on single node hosts\n\nSince commit e67b72b90b7e (\"tcp: use alloc_large_system_hash() to\nallocate table_perturb\"), table_perturb comes from\nalloc_large_system_hash(). On 64-bit hosts with more than one node with\nmemory, hashdist is set and the table comes from vmalloc_huge().\nEverywhere else it needs one contiguous 256KB block.\n\nWhen that block isn't there, for example after many HugeTLB pages w",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-146391",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:19:48.217",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ntap: clear the socket file pointer on release to fix a struct file UAF\n\ntap_open() stores the file in the socket embedded in the tap_queue,\nand nothing has ever cleared it when the file is released. As in tun,\na frame written to the fd keeps the socket alive after close(), and\nsk->sk_socket->file then points to a freed struct file.\n\nA frame written to a macvtap device on top of a bridge reaches\nnfnetlink_queue with the tap sock",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157314",
+    "score": 8.7,
+    "severity": "HIGH",
+    "published": "2026-12-22T14:20:25.440",
+    "description": "Leemons through 1.23.0 contains a path traversal vulnerability in the leebrary plugin's unauthenticated publicFolderRest action that allows remote attackers to read arbitrary server files. Attackers who know a public file id can append traversal sequences to the file route, which handleReadStream() passes unnormalized to fs.createReadStream(), reading files with Node.js process privileges.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157370",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:36.570",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/mediatek: Keep the mutex node reference across deferred binds\n\nmtk_drm_probe() acquires private->mutex_node and releases that reference\non probe failure or in mtk_drm_remove(). The component bind callback does\nnot acquire another reference, so it must not put the node when the mutex\nplatform device is not available.\n\nIf this bind failure propagates through component_master_add_with_match(),\nthe probe error path puts the sam",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157371",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:36.700",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/imagination: Don't truncate the layer count in max_rts\n\nhwrt_init_kernel_structure() stores the 32-bit args->layers from\nuserspace in the 16-bit hwrt->max_rts:\n\n\thwrt->max_rts = args->layers;\n\nhwrt_data_init_fw_structure() then allocates the SRTC and RAA objects\nwhen args->layers > 1, but hwrt_data_fini_fw_structure() only frees them\nwhen hwrt->max_rts > 1. With layers = 0x10000 or 0x10001, max_rts ends\nup as 0 or 1, so bot",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157377",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:37.400",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/amdkfd: lock event_mutex while counting events for CRIU\n\ncriu_get_process_object_info() holds p->mutex while counting events\nin p->event_idr. Event creation and destruction use p->event_mutex,\nso the event IDR can change during the walk. If an event is removed,\nthe walk can access a freed IDR node.\n\nHold p->event_mutex while counting events.\nkfd_criu_checkpoint_events() uses the same lock when walking the\nevent IDR. Event c",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157423",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:42.577",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\niommu/vsi: Unlink the IOMMU from its old domain under that domain's lock\n\nAttaching a paging domain moves iommu->node to the new domain's list\nholding only the new domain's lock. A concurrent map or unmap on the old\ndomain walks the old list in vsi_iommu_flush_tlb() and can follow the\nmoved node into the new list.\n\nUnlink the IOMMU under the old domain's lock first.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157429",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:43.287",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: leapraid: Bound the phy index used to update card links\n\nSAS device page 0 provides phy_num, which leapraid passes straight into\nleapraid_transport_update_links() as the index into\ntopo_node->card_phy[]. That array holds phys_num entries from the IO-unit\nor expander page, and nothing compares the two. A controller that reports a\nlarger phy_num in the device page than the parent topology node has makes\nthe driver write pas",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157435",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:44.033",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: scsi_ioctl: Require write access for the depopulation commands\n\nscsi_cmd_allowed() lets anybody who can open a SCSI device, even read-only,\nsend any SERVICE ACTION IN(16) command. Besides READ CAPACITY(16) and the\nother read-only service actions, that opcode also carries the storage\nelement depopulation commands of SBC-4: REMOVE ELEMENT AND TRUNCATE,\nRESTORE ELEMENTS AND REBUILD and REMOVE ELEMENT AND MODIFY ZONES. These\n",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157436",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:44.140",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nhwmon: (da9052) Tie the tsiref regulator to the hwmon device\n\nda9052_hwmon_probe() calls devm_regulator_get_enable_read_voltage() on\nthe parent MFD device, because the tsiref supply is described in the\nPMIC node. The reference and the enable then belong to the parent and\nare not dropped when the probe fails later or when the hwmon driver is\nunbound. Every new bind enables the regulator once more.\n\nLook the regulator up on the p",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157471",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:48.523",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nrust_binder: use u64 for node and handle reference counts\n\nOn 32-bit platforms, node and handle reference counts currently use\nusize, so an unprivileged process can overflow them using repeated\nBC_ACQUIRE or BC_INCREFS commands. This triggers an overflow panic when\noverflow checks are enabled, or wraps around and corrupts reference\ncounts when they are disabled. Thus, use u64 for node and handle\nreference counts to prevent over",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157473",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:48.743",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nrust_binder: make work items of a deleted node a no-op\n\nWhen a node has no references left, do_work_locked() removes it from\nthe owner's nodes tree. However, a Node work item may still be queued\nat that point. This happens when a strong zero2one increment is\nscheduled through a NodeWrapper while the Node is already queued, all\nreferences are dropped again, and the wrapper runs first and deletes\nthe node.\n\nWhen the stale work it",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157492",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:51.003",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\next4: don't free the tmp_inode tree after a partial migration swap\n\next4_ext_migrate() cleans up the temporary inode when\next4_ext_swap_inode_data() fails:\n\n\tretval = ext4_ext_swap_inode_data(handle, inode, tmp_inode);\n\tif (retval)\n\t\tfree_ext_block(handle, tmp_inode);\n\next4_ext_swap_inode_data() switches the inode to extents and copies the\ntree root into it before it frees the old indirect block map, so it can\nreturn an error a",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157505",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:52.530",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\next4: track zeroed out blocks of unwritten extents for fast commit\n\nWhen ext4_ext_convert_to_initialized() converts part of an unwritten\nextent, it may zero out the blocks before and after that range (a side\nonly if it fits together with the range in s_extent_max_zeroout_kb,\n32 KiB by default, and the extent ends within i_disksize or the write)\nand convert them to written together with it, instead of splitting them\noff. ext4_sp",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157506",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:52.653",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\next4: don't cache unzeroed blocks as written after a failed zeroout\n\next4_ext_convert_to_initialized() may zero out the blocks before and\nafter the range being written and convert them to written together with\nit, instead of splitting them off the unwritten extent. If\next4_ext_zeroout() fails for one side, it falls back to splitting the\nextent, so the blocks on that side stay unwritten in the extent tree.\nBut zero_ex1 or zero_e",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157518",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:54.097",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm/execmem: handle potential allocation errors in the maple tree\n\nexecmem_cache_clean() and execmem_cache_alloc_locked() ignore potential\nallocation failures in mas_store_gfp().\n\nWhile in practice they are unlikely to happen, it's better to handle those\nerrors and ensure the integrity of the ROX cache.\n\nPreallocate the maple tree nodes for the stores that must not fail and\norder the maple tree updates so that there won't be any",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157529",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:55.447",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\namt: fix use-after-free when a Membership Update re-arms a freed tunnel\n\namt_update_handler() refreshes a relay tunnel's garbage-collection timer\nwith mod_delayed_work() on a tunnel found by an RCU walk. A concurrent\namt_tunnel_expire() can unlink and free that tunnel while the Update path\nstill has the cached pointer, leaving gc_wq armed in freed memory.\n\nA tunnel can also be freed twice. amt_dev_stop() unlinks and frees\ntunne",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157533",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:55.923",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/vc4: dsi: Register the PHY clock provider with devm\n\nvc4_dsi_init_phy_clocks() is called from the component bind. It\nallocates the clock data with devm_kzalloc() and registers the clocks\nwith devm_clk_hw_register(), so both are released with the devres group\nthat the component framework opens for the bind, when the bind fails\nlater or the component is unbound. The OF clock provider that points at\nthat data is added with of_",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157547",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:57.547",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\npinctrl: ocelot: do not use the chained irqchip behind a sleeping bus\n\nSince the driver can use a regmap on a bus that can sleep, as for\nVSC7512 attached over SPI, it still registers the gpiochip as not\nsleeping and adds the chained irqchip when the node has an interrupt.\nThe chained handler and the irq_chip callbacks run in atomic context and\naccess the registers through that regmap, and consumers may use the\nlines of a gpioch",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157554",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:58.407",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: dcb: flush rewrite table on device unregister\n\nIn dcbnl_flush_dev(), which is called upon NETDEV_UNREGISTER for net\ndevices with dcbnl_ops, only entries in dcb_app_list matching\ndev->ifindex are freed. The entries in dcb_rewr_list added via\ndcb_setrewr() are not flushed.\n\nThis causes a memory leak of struct dcb_app_type nodes in dcb_rewr_list\nwhen a DCB-capable net device is unregistered, and leaves stale entries\nin the gl",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157560",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:59.207",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\naccel/rocket: release the shared device's devres on teardown\n\nrocket_device_init() attaches its allocations to the shared \"rknn\"\nplatform device via devres: devm_drm_dev_alloc(), devm_kcalloc() for\nthe cores array and devm_mutex_init(). That device is registered at\nmodule init, never binds to a driver, and is only unregistered at\nmodule exit - so its devres list is not released for as long as the\nmodule is loaded.\n\nrocket_devic",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157576",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:21:01.563",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxarray: clear the new head's parent before freeing the old head\n\nxas_shrink() passes the old head to xa_node_free(), which queues it with\ncall_rcu(), before it clears the new head's parent pointer.  A lockless\nwalker that loads the new head after the grace period has started can\nstill climb from it into the old head through xa_parent(), as xas_find(),\nxas_find_marked(), xas_next() and xas_prev() do when they step past the\nend o",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157673",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:21:13.687",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/mlx5e: Initialize IPsec XArrays with XA_FLAGS_LOCK_BH\n\nipsec->sadb and ipsec->ipsec_obj_id_map are created without\nXA_FLAGS_LOCK_BH, so their lock type is a plain spinlock, but every\nmutation uses the _bh accessors.\n\nNode insertion drops+reacquires the lock with the lock variants\ncorresponding to the configured type. Using the wrong type therefore\nleaves bottom halves disabled during the allocation.\n\nFix this mismatch by us",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-47607",
+    "score": 9.0,
+    "severity": "CRITICAL",
+    "published": "2026-12-22T14:21:17.243",
+    "description": "NVIDIA UFM Enterprise for InfiniBand platforms contains a vulnerability in the SHARP_AM component, where a user on the compute node could cause a stack-based buffer overflow by sending crafted messages. A successful exploit of this vulnerability might lead to code execution.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-47608",
+    "score": 8.0,
+    "severity": "HIGH",
+    "published": "2026-12-22T14:21:17.433",
+    "description": "NVIDIA UFM Enterprise for InfiniBand platforms contains a vulnerability in the SHARP_AM component, where a user on the compute node could cause memory corruption by sending crafted messages. A successful exploit of this vulnerability might lead to data tampering and code execution.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157213",
+    "score": 8.1,
+    "severity": "HIGH",
+    "published": "2026-12-22T16:23:38.637",
+    "description": "Impact:\n\n@fastify/jwt lets the verification key be a function that accepts a Node style callback or returns a promise, which is the usual setup for JWKS or kid lookups. When such a key is combined with the callback form of fastify.jwt.verify(token, [options,] callback), the plugin does not wait for the verification to complete: the callback is invoked with err set to null and a pending Promise as the decoded value for any token, including forged, unsigned (alg: none), expired, and malformed ones",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-123636",
+    "score": 8.7,
+    "severity": "HIGH",
+    "published": "2026-12-22T17:18:39.453",
+    "description": "Deserialization of Untrusted Data vulnerability in the handoff data handler of OpenRiak riak_kv allows a remote attacker to crash a node via a crafted handoff object. riak_kv_vnode:handle_handoff_data/2 decodes each object it receives during partition handoff with binary_to_term/1 in decode_binary_object/1, and again in riak_object:from_binary/3, without the safe option. The riak_core handoff receiver forwards PT_MSG_OBJ frames to the vnode without decoding them, so this decode is reachable even",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-125713",
+    "score": 8.7,
+    "severity": "HIGH",
+    "published": "2026-12-22T17:18:40.097",
+    "description": "Deserialization of Untrusted Data vulnerability in the vector clock handling of OpenRiak riak_kv allows a remote client to crash a node via a crafted encoded vector clock. Riak returns each object's vector clock to the client in encoded form and expects it back unchanged on a later write. riak_object:decode_vclock/1 decodes that value with binary_to_term/1 without the safe option, and nothing binds it to a vector clock the cluster issued. The PB get, put and delete requests and the HTTP object r",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-127291",
+    "score": 8.7,
+    "severity": "HIGH",
+    "published": "2026-12-22T17:18:40.487",
+    "description": "Deserialization of Untrusted Data vulnerability in the secondary index query handling of OpenRiak riak_kv allows a remote client to crash a node via a crafted continuation. A paginated 2i query returns an opaque continuation, which the client sends back to fetch the next page. riak_index:decode_continuation/1 decodes that value with binary_to_term/1 without the safe option, and nothing binds it to the continuation the node issued. The HTTP index resource, RpbIndexReq and RpbCSBucketReq all reach",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-144197",
+    "score": 8.7,
+    "severity": "HIGH",
+    "published": "2026-12-22T17:18:47.473",
+    "description": "Deserialization of Untrusted Data vulnerability in the HTTP object resource of OpenRiak riak_kv allows a remote client to crash a node via a crafted object value. A PUT or POST to the object API stores the request body unchanged for every content type except application/x-erlang-binary. For that content type, riak_kv_wm_utils:accept_value/2 decodes the body with binary_to_term/1 without the safe option.\n\nA body that names enough previously unseen atoms fills the atom table and aborts the virtual",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-155822",
+    "score": 6.0,
+    "severity": "MEDIUM",
+    "published": "2026-12-22T17:19:02.930",
+    "description": "open62541 1.5.0 through 1.5.11 contains a stack-based buffer overflow vulnerability in setHistoricalEvent() in src/server/ua_subscription_event.c, which passes the EventFilter stored in a node's HistoricalEventFilter property to evaluateWhereClause() without the validation applied to monitored item filters. A WhereClause with more than 64 elements writes past the fixed-size operatorResults array on the stack, and out-of-range ElementOperand indices or operand counts read out of bounds. Authentic",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157999",
+    "score": 9.4,
+    "severity": "CRITICAL",
+    "published": "2026-12-22T17:19:14.487",
+    "description": "AMHandlers provides resource handlers for the FABRIC testbed. From version 1.5.0 through 2.0.2, its CPU pinning and NUMA tuning operational actions pass caller-supplied values to an Ansible shell task without adequate validation. An authenticated user authorized to perform one of these actions on a provisioned resource can cause commands to run on the worker node under the account used by the Aggregate Manager. Version 2.1.0 fixes the issue",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-77861",
+    "score": 8.7,
+    "severity": "HIGH",
+    "published": "2026-12-22T17:19:16.340",
+    "description": "Deserialization of Untrusted Data vulnerability in the partition handoff receiver of riak_core, as shipped in riak_core_lite, OpenRiak riak_core, riak_core_ng and riak_core_ng_up, allows an unauthenticated remote attacker to crash a node via a crafted handoff frame. The handoff listener accepts TCP connections on the configured handoff port and hands each socket to riak_core_handoff_receiver, which decodes the payload of PT_MSG_BATCH, PT_MSG_VERIFY_NODE and PT_MSG_CONFIGURE frames with binary_to",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-102661",
+    "score": 6.9,
+    "severity": "MEDIUM",
+    "published": "2026-12-22T19:18:06.070",
+    "description": "concordium-node is the main concordium node implementation. In versions before 10.0.9, Concordium Node deserializes peer-controlled FinalizerSet data into a growing arbitrary-precision integer before validating consensus messages. A malicious peer can supply oversized sets that cause superlinear processing, consuming CPU and disrupting consensus message handling. The parser is shared by several consensus wire objects, including quorum and timeout certificates. Version 10.0.9 fixes the issue.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-130389",
+    "score": 7.6,
+    "severity": "HIGH",
+    "published": "2026-12-22T21:18:05.247",
+    "description": "An attacker without a Grafana account can craft an Explore link that runs JavaScript in the browser session of any signed-in user with Explore access who opens it, by placing markup in a Node Graph node icon (cross-site scripting).",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-158251",
+    "score": 9.4,
+    "severity": "CRITICAL",
+    "published": "2026-12-22T23:18:32.437",
+    "description": "Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolated into ifupdown2 route or SNAT lines, executing commands as root on every cluster node.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-158285",
+    "score": 7.1,
+    "severity": "HIGH",
+    "published": "2026-12-22T23:18:38.960",
+    "description": "JsSIP before 3.14.1 contains a NULL pointer dereference vulnerability in RTCSession._receiveNotify() that fails to return after rejecting NOTIFY requests lacking an Event header. Remote session peers can send an in-dialog NOTIFY without an Event header to raise an uncaught TypeError, terminating the hosting Node.js process.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-158338",
+    "score": 8.7,
+    "severity": "HIGH",
+    "published": "2026-12-23T00:19:04.047",
+    "description": "zip-a-folder 2.0.0 before 7.0.1 contains a path traversal vulnerability in collectGlobEntries() that allows attackers controlling the source argument to package files outside the working directory. Attackers can supply absolute or '..' glob patterns to zip(), tar() or sevenZip() to disclose any file readable by the Node.js process.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-155436",
+    "score": 6.9,
+    "severity": "MEDIUM",
+    "published": "2026-12-23T05:19:58.483",
+    "description": "Allocation of Resources Without Limits or Throttling vulnerability in turnhub expression allows an attacker who controls expression text to exhaust the BEAM atom table and stop the node.\n\nExpression.V2.Callbacks.implements/3 in lib/expression/v2/callbacks.ex converts each function name of an evaluated expression to an atom with String.to_atom/1, once as written and once with a _vargs suffix. The conversion runs before the check that the callback module exports the function. An unknown name retur",
+    "kev": false
+   }
+  ],
+  "nodejs": [
+   {
+    "id": "CVE-2026-140948",
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "published": "2026-12-21T15:35:57.360",
+    "description": "HCL AppScan Issue Gateway - NodeJS is affected by a Hard-coded Keys and Credentials vulnerability due to sensitive keys and credentials being embedded directly in its source code, which could allow an attacker to discover and misuse them to gain unauthorized access to application data, connected services, or the underlying system.",
+    "kev": false
+   }
+  ],
+  "postgres": [
+   {
+    "id": "CVE-2026-141174",
+    "score": 7.2,
+    "severity": "HIGH",
+    "published": "2026-12-21T15:35:57.660",
+    "description": "qcadoo MES is vulnerable to SQL Injection via the sidx parameter in the documentPositions endpoint.\u00a0 The sidx value from the HTTP request is placed into an SQL query without validation. An authenticated attacker with any account, including one without warehouse-related roles, can inject SQL and read arbitrary data from the PostgreSQL database, including password hashes, order, recipe and inventory data. Injected SQL can also delay responses, causing denial of service.\n\n\nThis issue was fixed in v",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-141176",
+    "score": 7.2,
+    "severity": "HIGH",
+    "published": "2026-12-21T15:35:58.013",
+    "description": "qcadoo MES is vulnerable to SQL injection through the names of attribute filter parameters (attrs.*) of the documentPositions endpoint. A crafted parameter name is placed into an SQL query without proper sanitization. An authenticated attacker with any account, including one without warehouse permissions, can perform blind SQL injection and read arbitrary data from the PostgreSQL database.\n\n\nThis issue was fixed in version 3.2.3.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156777",
+    "score": 8.6,
+    "severity": "HIGH",
+    "published": "2026-12-21T18:20:24.887",
+    "description": "Yiisoft db-pgsql 2.0.0 before 2.1.0 contains an SQL injection vulnerability in MultiRangeValueBuilder::build() that concatenates multirange array elements into a quoted SQL literal without escaping or parameter binding. Authenticated users controlling array values passed to PostgreSQL multirange columns via insert(), insertBatch(), update() or upsert() can close the literal and append SQL to change their role or copy password hashes.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156518",
+    "score": 2.1,
+    "severity": "LOW",
+    "published": "2026-12-21T21:18:05.403",
+    "description": "A vulnerability was determined in Zalando postgres-operator up to 2.0.3. Affected is the function execCreateOrAlterExtension/execCreateOrAlterPublication/syncPublication of the file pkg/cluster/database.go of the component Database Handler. This manipulation causes sql injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157934",
+    "score": 7.0,
+    "severity": "HIGH",
+    "published": "2026-12-22T16:24:23.613",
+    "description": "Lago 0.52.0-beta before 1.52.0 contains an sql injection vulnerability in PostgresStore#presence_condition that allows authenticated organization administrators to inject SQL through the billable metric field_name. Attackers can set a field_name containing a single quote so usage aggregation runs injected SQL, enabling blind reads of other organizations' billing data and query delays.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-77211",
+    "score": 7.1,
+    "severity": "HIGH",
+    "published": "2026-12-22T20:19:34.910",
+    "description": "Flowable through 8.0.0 contains a missing authorization vulnerability in the management table data REST endpoint that only checks whether the requested table exists in the database rather than whether it belongs to Flowable. Authenticated attackers holding the access-rest-api privilege can read the contents of any table the datasource connection can select, including other applications' tables and database catalog tables such as pg_shadow on PostgreSQL.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-158314",
+    "score": 7.5,
+    "severity": "HIGH",
+    "published": "2026-12-23T00:19:03.110",
+    "description": "Cube is a semantic layer for building data applications. Prior to versions 1.4.4, 1.6.70, and 1.7.11, when its PostgreSQL-compatible SQL API is enabled and reachable, Cube can allocate excessive memory while processing network messages. An unauthenticated remote client can make the service unavailable. The extent of the disruption depends on deployment resource limits. Versions 1.4.4, 1.6.70, and 1.7.11 contain a fix.",
+    "kev": false
+   }
+  ],
+  "postgresql": [
+   {
+    "id": "CVE-2026-141174",
+    "score": 7.2,
+    "severity": "HIGH",
+    "published": "2026-12-21T15:35:57.660",
+    "description": "qcadoo MES is vulnerable to SQL Injection via the sidx parameter in the documentPositions endpoint.\u00a0 The sidx value from the HTTP request is placed into an SQL query without validation. An authenticated attacker with any account, including one without warehouse-related roles, can inject SQL and read arbitrary data from the PostgreSQL database, including password hashes, order, recipe and inventory data. Injected SQL can also delay responses, causing denial of service.\n\n\nThis issue was fixed in v",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-141176",
+    "score": 7.2,
+    "severity": "HIGH",
+    "published": "2026-12-21T15:35:58.013",
+    "description": "qcadoo MES is vulnerable to SQL injection through the names of attribute filter parameters (attrs.*) of the documentPositions endpoint. A crafted parameter name is placed into an SQL query without proper sanitization. An authenticated attacker with any account, including one without warehouse permissions, can perform blind SQL injection and read arbitrary data from the PostgreSQL database.\n\n\nThis issue was fixed in version 3.2.3.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156777",
+    "score": 8.6,
+    "severity": "HIGH",
+    "published": "2026-12-21T18:20:24.887",
+    "description": "Yiisoft db-pgsql 2.0.0 before 2.1.0 contains an SQL injection vulnerability in MultiRangeValueBuilder::build() that concatenates multirange array elements into a quoted SQL literal without escaping or parameter binding. Authenticated users controlling array values passed to PostgreSQL multirange columns via insert(), insertBatch(), update() or upsert() can close the literal and append SQL to change their role or copy password hashes.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-77211",
+    "score": 7.1,
+    "severity": "HIGH",
+    "published": "2026-12-22T20:19:34.910",
+    "description": "Flowable through 8.0.0 contains a missing authorization vulnerability in the management table data REST endpoint that only checks whether the requested table exists in the database rather than whether it belongs to Flowable. Authenticated attackers holding the access-rest-api privilege can read the contents of any table the datasource connection can select, including other applications' tables and database catalog tables such as pg_shadow on PostgreSQL.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-158314",
+    "score": 7.5,
+    "severity": "HIGH",
+    "published": "2026-12-23T00:19:03.110",
+    "description": "Cube is a semantic layer for building data applications. Prior to versions 1.4.4, 1.6.70, and 1.7.11, when its PostgreSQL-compatible SQL API is enabled and reachable, Cube can allocate excessive memory while processing network messages. An unauthenticated remote client can make the service unavailable. The extent of the disruption depends on deployment resource limits. Versions 1.4.4, 1.6.70, and 1.7.11 contain a fix.",
+    "kev": false
+   }
+  ],
+  "python": [
+   {
+    "id": "CVE-2026-156353",
+    "score": 2.1,
+    "severity": "LOW",
+    "published": "2026-12-21T15:38:25.010",
+    "description": "A vulnerability was detected in sgl-project SGLang up to 1.0.0. Affected by this issue is the function create_video of the file python/sglang/multimodal_gen/runtime/entrypoints/openai/video_api.py. The manipulation of the argument diffusers_kwargs results in improper input validation. It is possible to launch the attack remotely. The exploit is now public and may be used. Upgrading to version 1.0.1 can resolve this issue. The patch is identified as d40775ee966db10ba6c176cb5776456797ec71f3. Upgra",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-155815",
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "published": "2026-12-21T19:18:57.693",
+    "description": "mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes caller-supplied Python to eval() and exec() in the server process with full builtins. When the HTTP transport is enabled, as it is by default in the project's Dockerfile with DNS rebinding protection disabled, any unauthenti",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156488",
+    "score": 9.2,
+    "severity": "CRITICAL",
+    "published": "2026-12-21T19:18:58.757",
+    "description": "When an application logs a user-controlled mapping through the LogfireLoggingHandler of the Logfire Python SDK, as in logger.info('signup from %(username)s', json_body), the keys of the mapping can overwrite the attributes the handler uses internally. As a result, the message template used by Logfire can be user-controlled, which can result in denial of service or arbitrary code execution.\n\nWhen a mapping is passed as the args of a logging call, the fill_attributes() method merges all of its key",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156489",
+    "score": 9.2,
+    "severity": "CRITICAL",
+    "published": "2026-12-21T19:18:58.950",
+    "description": "When an application instrumented with logfire.instrument_mcp() from the Logfire Python SDK calls a tool of an MCP server, the name of the tool is used as part of the message template of the created span. As this name is provided by the MCP server, the message template used by Logfire can be controlled by the server, which can result in denial of service or arbitrary code execution.\n\nWith version 1 of the mcp package, instrument_mcp() wraps the BaseSession.send_request() method to create a span f",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-102602",
+    "score": 5.9,
+    "severity": "MEDIUM",
+    "published": "2026-12-21T22:19:13.457",
+    "description": "aiosonic is a Python asyncio http and websockets client. In versions 1.0.2 and earlier, aiosonic automatically decompresses gzip and deflate response bodies without bounding the decompressed size. A malicious or compromised server returning a highly compressed response can exhaust memory in an application that uses the client, causing denial of service. Version 1.0.3 fixes the issue.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-87010",
+    "score": 6.7,
+    "severity": "MEDIUM",
+    "published": "2026-12-21T22:19:32.173",
+    "description": "rarfile is a Python module designed for RAR archive reading. In versions before 4.3, when rarfile parses an untrusted RAR3 archive, its legacy sub-block parser uses an unchecked archive-supplied size for an eager read before validating the header checksum. A malformed archive can exhaust process memory and interrupt any service that parses it. Version 4.4 fixes the issue.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-97709",
+    "score": 6.8,
+    "severity": "MEDIUM",
+    "published": "2026-12-21T22:19:33.073",
+    "description": "aiosonic is a Python asyncio http and websockets client. In versions 1.0.2 and earlier, when aiosonic follows redirects to a different network location, its credential filter leaves caller-supplied Cookie and Proxy-Authorization headers intact. A server that controls the redirect can make the client send those session cookies or proxy credentials to an attacker-controlled destination. Version 1.0.3 fixes the issue.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-97710",
+    "score": 5.4,
+    "severity": "MEDIUM",
+    "published": "2026-12-21T22:19:33.257",
+    "description": "aiosonic is a Python asyncio http and websockets client. In versions 1.0.2 and earlier, aiosonic serializes caller-supplied HTTP/1.1 header names and values without rejecting carriage returns or line feeds. An attacker whose input reaches those headers can insert additional headers or split the request, altering what the upstream server receives. Version 1.0.3 fixes the issue.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156933",
+    "score": 8.5,
+    "severity": "HIGH",
+    "published": "2026-12-21T23:19:04.990",
+    "description": "cif2ice before 0.4.2 contains an eval injection vulnerability in read_and_process() in cif2ice/read_cif.py that passes CIF symmetry operation entries to eval() with full builtins. Attackers can supply a crafted CIF file with malicious _symmetry_equiv_pos_as_xyz or _space_group_symop_operation_xyz entries to execute Python code and OS commands as the converting user.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156934",
+    "score": 8.5,
+    "severity": "HIGH",
+    "published": "2026-12-21T23:19:05.177",
+    "description": "Crystals through 1.7.0 contains an eval injection vulnerability in CIFParser.sym_ops_from_equiv() in crystals/parsers.py that passes symmetry operation tokens to eval(). Attackers can supply a crafted CIF file that, when loaded with Crystal.from_cif(), executes arbitrary Python code as the loading user while the crystal loads normally.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156935",
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "published": "2026-12-21T23:19:05.353",
+    "description": "SModelS before 3.3.0 contains an eval injection vulnerability in DatabaseServer.lookUpResult() that allows unauthenticated attackers to execute code by sending crafted query packets. Attackers who can connect to the unauthenticated database server socket can place Python code in the last colon-separated query field to run code as the server user.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156936",
+    "score": 8.7,
+    "severity": "HIGH",
+    "published": "2026-12-21T23:19:05.540",
+    "description": "liquidpy 0.10.0 before 0.10.4 contains a sandbox escape vulnerability in _get_prop() that allows template authors to bypass sandboxed attribute restrictions by using plain getattr() in filters. Attackers can craft templates using attr, map, where, sort or reject filters to reach dunder attributes like __class__, __subclasses__ and __globals__ to execute Python code and OS commands.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156937",
+    "score": 8.5,
+    "severity": "HIGH",
+    "published": "2026-12-21T23:19:05.767",
+    "description": "cmaqsatproc before 0.5.3 contains an eval injection vulnerability in griddesc() in cmaq.py that allows attackers to execute Python code by supplying crafted GRIDDESC files. Attackers can embed Python expressions in grid name or projection name lines, which open_griddesc() passes to eval(), running code as the user while the grid still loads normally.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156938",
+    "score": 8.5,
+    "severity": "HIGH",
+    "published": "2026-12-21T23:19:05.943",
+    "description": "FinalCif through 182 contains an eval injection vulnerability in SymmetryElement._float() in finalcif/report/symm.py that passes symmetry operation translations containing '/' to eval() with full builtins. Attackers can supply a crafted CIF file whose bond, angle, torsion or hydrogen bond tables reference such symmetry operations to execute Python code when a user generates a report.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156593",
+    "score": 5.5,
+    "severity": "MEDIUM",
+    "published": "2026-12-22T02:19:13.790",
+    "description": "A flaw has been found in sgl-project SGLang up to 1.0.1. This vulnerability affects the function decode_reasoning_state of the file python/sglang/srt/entrypoints/openai/responses_adapters.py of the component OpenAI Responses API. This manipulation of the argument encrypted_content causes highly compressed data. The attack may be initiated remotely. The exploit has been published and may be used. The pull request to fix this issue awaits acceptance.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156594",
+    "score": 5.5,
+    "severity": "MEDIUM",
+    "published": "2026-12-22T02:19:14.053",
+    "description": "A vulnerability has been found in sgl-project SGLang up to 1.0.0. This issue affects the function build_cosmos3_action_sampling_params of the file python/sglang/multimodal_gen/runtime/entrypoints/action/cosmos3.py. Such manipulation leads to allocation of resources. The attack may be launched remotely. The exploit has been disclosed to the public and may be used. The pull request to fix this issue awaits acceptance.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156352",
+    "score": 5.5,
+    "severity": "MEDIUM",
+    "published": "2026-12-22T12:19:21.107",
+    "description": "A security vulnerability has been detected in sgl-project SGLang up to 1.0.0. Affected by this vulnerability is the function build_sampling_params of the file python/sglang/multimodal_gen/runtime/entrypoints/openai/utils.py. The manipulation of the argument Profile leads to allocation of resources. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 1.0.1 addresses this issue. The identifier of the patch is 58859cd81a40909",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-3123",
+    "score": 7.7,
+    "severity": "HIGH",
+    "published": "2026-12-22T13:19:24.570",
+    "description": "A flaw was found in TrustyAI LMEvalJob. This vulnerability allows a user with standard edit permissions in any namespace to bypass security policies by creating an LMEvalJob that references a malicious git repository. When `permitOnline: allow` is set, the system fails to enforce the `permitCodeExecution: deny` policy, leading to the unconditional execution of arbitrary Python code from the repository. This can result in the unauthorized disclosure of sensitive information, such as mounted secre",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157292",
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "published": "2026-12-22T14:20:21.193",
+    "description": "mcp-memory-service 10.6.0 before 12.9.0 contains an information disclosure vulnerability in the get_server_status() handler that exposes process ID, operating system, kernel version, and Python version. Attackers with read access, or any remote client when anonymous access is enabled, can request GET /api/server/status to fingerprint the host for targeted exploit selection.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157572",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:21:00.733",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: vhci: Serialize packet reception with device creation\n\nThe hci_dev passed to hci_recv_frame() must stay alive until the receive\noperation finishes. __vhci_create_device() stores data->hdev before\nhci_register_dev() and frees the device if registration fails.\nvhci_get_user() checks and uses that pointer without taking the\nopen_mutex held by the creator or a device reference.\n\nAn incoming packet write can overlap the d",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-102662",
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "published": "2026-12-22T19:18:06.213",
+    "description": "Datanika is a Python-native platform that combines dlt with dbt-core , adding visual pipeline management, scheduling, and monitoring. In versions 0.1.0 and earlier, Datanika Core validates the address of a user-configured REST connector but resolves its hostname again when the connector runs. In self-hosted deployments, an authenticated user who can create connections can use DNS rebinding to make the worker fetch internal resources and receive their responses in a pipeline. The second resolutio",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-158238",
+    "score": 8.7,
+    "severity": "HIGH",
+    "published": "2026-12-22T23:18:30.053",
+    "description": "mirror-leech-telegram-bot before commit bdbf0d0 contains an eval injection vulnerability in YtDlp.new_event() in bot/modules/ytdlp.py that passes the -opt argument to Python eval(). Non-owner members of authorized chats can send /ytdl or /ytdlleech commands with crafted -opt values to execute Python code and OS commands with bot process privileges.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-158289",
+    "score": 8.5,
+    "severity": "HIGH",
+    "published": "2026-12-22T23:18:39.830",
+    "description": "LUNAR before commit a9ef88c contains a code injection vulnerability in nuttered_eval() in src/cif2lmp.py that passes CIF symmetry operation entries to eval(). Attackers can supply a crafted .cif file with malicious _symmetry_equiv_pos_as_xyz entries that use Python attribute traversal to reach os.system and execute commands as the processing user.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-158291",
+    "score": 8.5,
+    "severity": "HIGH",
+    "published": "2026-12-22T23:18:40.193",
+    "description": "pydantic-avro before 0.13.1 contains a code injection vulnerability in the avro_to_pydantic code generator that allows attackers to inject Python code through unvalidated Avro record, enum, symbol, and field names. Attackers who control a converted Avro schema can embed Python statements in names, which execute when the generated model module is imported.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-158294",
+    "score": 8.5,
+    "severity": "HIGH",
+    "published": "2026-12-22T23:18:40.763",
+    "description": "py_mesa_reader before 0.4.1 contains an eval injection vulnerability in MesaData.read_log_data() and read_model_data() that passes MESA file header values to eval(). Attackers can supply a crafted MESA LOGS directory, history.data, profile, or .mod model file to execute Python code as the user loading it.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-158296",
+    "score": 8.5,
+    "severity": "HIGH",
+    "published": "2026-12-22T23:18:41.133",
+    "description": "cardiac-geometries before 1.1.9 contains an eval injection vulnerability in populate_data(), Geometry.from_folder(), and load_microstructure() that passes HDF5 function signature attributes to eval(). Attackers can supply a crafted geometry .h5 file with malicious signature attributes to execute arbitrary Python code as the user who loads it.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-158297",
+    "score": 7.7,
+    "severity": "HIGH",
+    "published": "2026-12-22T23:18:41.317",
+    "description": "ampworks before 0.1.1 contains a code injection vulnerability in the dQdV GUI upload_data callback that passes the triggering component prop_id to eval(). Attackers can lure a GUI user to a malicious page, use DNS rebinding against the unvalidated Host header, and send a crafted trigger id to execute Python code as the user.",
+    "kev": false
+   }
+  ],
+  "redis": [
+   {
+    "id": "CVE-2026-156530",
+    "score": 9.4,
+    "severity": "CRITICAL",
+    "published": "2026-12-21T15:38:29.290",
+    "description": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under allowlisted method names to reach the host Function, executing commands and reading worker database, ClickHouse and Redis credentials.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156562",
+    "score": 7.1,
+    "severity": "HIGH",
+    "published": "2026-12-21T15:38:36.957",
+    "description": "Redis 8.0.0 through 8.12.2 contains a use-after-free vulnerability in Vector Sets RDB deserialization that accepts duplicate HNSW node IDs in serialized payloads. Authenticated attackers can RESTORE a crafted payload, remove a node with VREM, then dereference the stale link with VLINKS to crash the server.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157031",
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "published": "2026-12-22T03:18:02.717",
+    "description": "Redis-commander 0.7.0 before 1.0.2 contains a missing authentication vulnerability in createApp() that disables authentication when only SSO JWT sign-in is configured without static HTTP Basic credentials. Unauthenticated attackers can call API v3 and legacy routes directly or obtain session tokens via /api/v3/auth/sso or empty-credential signin to read, modify, delete keys and run Redis commands.",
+    "kev": false
+   }
+  ],
+  "systemd": [
+   {
+    "id": "CVE-2026-156732",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:06.247",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nusb: xhci: Demote isoch buffer overrun message to debug level\n\nAn isochronous Buffer Overrun event means the device sent more\ndata than the TD could hold.\nThis is triggered by the device, not by a driver bug, and the\nerror is already reported to the class driver as\n-EOVERFLOW in iso_frame_desc[].status.\n\nLogging it with xhci_warn() can flood the kernel log.\nA USB S/PDIF adapter (262a:9123) whose S/PDIF input loses its\nsignal pr",
+    "kev": false
+   }
+  ],
+  "tempo": [
+   {
+    "id": "CVE-2026-111799",
+    "score": 8.8,
+    "severity": "HIGH",
+    "published": "2026-12-21T15:35:40.440",
+    "description": "External Control of System or Configuration Setting in the multi-stage query (MSQ) task engine in Apache Druid 37.0.0 through 38.0.0 allows an authenticated user with read access to a datasource to execute arbitrary code as the Druid process user via query context parameters that the task runner applies as JVM options and system properties when launching MSQ worker tasks.\n\nUpgrade to Druid 39.0.0 or later if you are running an impacted version and allow clients to set query context parameters fr",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-155812",
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "published": "2026-12-21T18:19:58.933",
+    "description": "phantom-html-to-pdf through 0.8.3 contains a path traversal vulnerability in lib/conversion.js, where the caller-supplied tmpId option is joined into the temporary HTML, header, footer and PDF file paths under tmpDir without validation. When an application passes attacker-controlled input as tmpId, an attacker can use ../ sequences to create or overwrite files ending in html.html, header.html or footer.html in any directory writable by the process, with the HTML content supplied to the conversio",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156770",
+    "score": 7.1,
+    "severity": "HIGH",
+    "published": "2026-12-21T18:20:23.507",
+    "description": "hostapd 2.12 through 2.12.2 contains a missing authorization vulnerability in hostapd_handle_link_reconf_req() that allows unauthenticated associated stations to request AP MLD link additions. Attackers in radio range can send Link Reconfiguration Request frames to crash hostapd via a NULL state machine or obtain the group temporal key before the 4-way handshake.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-14232",
+    "score": 3.8,
+    "severity": "LOW",
+    "published": "2026-12-21T19:18:52.890",
+    "description": "The LifterLMS  WordPress plugin before 10.0.7 does not sanitize the filename used when generating an admin-table data export, allowing users with the custom Instructor or Instructor's Assistant role to write the export outside the protected temporary directory and expose a full student personal-data export at a publicly accessible URL.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-97695",
+    "score": 8.1,
+    "severity": "HIGH",
+    "published": "2026-12-21T21:18:13.370",
+    "description": "Scrumboy is self-hosted project management software for tracking work on boards, collaborating with teams, and automating workflows. In versions 3.22.5 and prior, Scrumboy's temporary-board claim handler checks an owner field that is unset at creation instead of checking the recorded creator. An authenticated user who knows another user's board identifier can claim it as a permanent project, take ownership, and lock the original creator out. The issue has been resolved in version 3.22.6.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-155471",
+    "score": 2.0,
+    "severity": "LOW",
+    "published": "2026-12-22T11:18:37.223",
+    "description": "Creation of Temporary File in Directory with Insecure Permissions vulnerability in Plug.Upload in elixir-plug plug allows a local user to read files that visitors upload to the application. Plug.Upload.random_file/1 creates the upload directory below the system temporary directory with File.mkdir_p/1 and each file with :file.write_file/3, and sets no permissions on either. With a umask of 022 the directory has mode 0755 and the files have mode 0644, so other users of the machine can list the dir",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-146337",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:19:41.240",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nmemstick: ms_block: Fix potential block buffer leak\n\nmsb_init_card() allocates a block buffer, but msb_data_clear() does\nnot free it. The buffer is leaked on probe failure, removal and\nwhen discarding the temporary card state used during resume.\n\nFree it with the other allocations in msb_data_clear().\n\nThis issue was found by our static analysis tool under development.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157415",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:41.607",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ntee: avoid accessing dma-buf shared memory after put\n\nparam_from_user_memref() obtains a temporary reference to the dma-buf\ntee_shm wrapper by ID. If closing the shared-memory file descriptor races\nwith the ioctl, this temporary reference can be the wrapper's last one.\ntee_shm_put() then frees the enclosing tee_shm_dmabuf_ref, but the function\nstill reads ref->parent_shm and ref->offset afterwards.\n\nSave the parent pointer and ",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157490",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:50.770",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\next4: propagate errors from fast commit bitmap rebuild\n\next4_fc_set_bitmaps_and_counters() rebuilds block bitmaps for modified\ninodes during fast-commit replay. When ext4_map_blocks() fails, the helper\nstops scanning but previously returned success. Errors from\next4_find_extent() were also discarded, so replay continued after an\nincomplete bitmap rebuild.\n\nReturn errors from the helper and propagate them through both replay cal",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157492",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:51.003",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\next4: don't free the tmp_inode tree after a partial migration swap\n\next4_ext_migrate() cleans up the temporary inode when\next4_ext_swap_inode_data() fails:\n\n\tretval = ext4_ext_swap_inode_data(handle, inode, tmp_inode);\n\tif (retval)\n\t\tfree_ext_block(handle, tmp_inode);\n\next4_ext_swap_inode_data() switches the inode to extents and copies the\ntree root into it before it frees the old indirect block map, so it can\nreturn an error a",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-157502",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-22T14:20:52.150",
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\next4: fix failed migrate freeing extent tree blocks\n\nIn case ext4_ext_swap_inode_data() fails it will clean up a failed\nmigration by freeing the extent tree in the tmp_inode. However, in\ncase we already copied the temporary inode's extent tree root into\nthe original inode, the process has been functionally finished.\nThe error case clean up calls free_ext_block() which will free those\nextent tree blocks while the original inode ",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-113626",
+    "score": 4.7,
+    "severity": "MEDIUM",
+    "published": "2026-12-22T21:18:03.810",
+    "description": "A flaw was found in glib2. A time-of-check to time-of-use (TOCTOU) race condition exists in temporary file creation when replacing files. A local attacker can exploit a brief window where temporary files are created with overly permissive file modes before permissions are restricted, allowing the attacker to open the file and read sensitive data written by another user.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-158290",
+    "score": 7.0,
+    "severity": "HIGH",
+    "published": "2026-12-22T23:18:40.010",
+    "description": "SeldomQA lounger before 1.8.1 contains an insecure deserialization vulnerability that allows local users to execute code as another user by planting malicious pickle files in a shared temporary cache directory. Attackers can pre-create the fixed <tempdir>/.diskcache directory used by the disk_cache decorator without a cache_path, causing pickle.load() to execute their payload when the victim calls a decorated function.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-140322",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-23T01:18:04.190",
+    "description": "CHI::Driver::File versions before 0.62 for Perl can return another key's cached value when forked processes write to the cache concurrently.\n\nCHI::Driver::File is the file-based cache driver for the CHI caching interface.\n\nEach value is written to a temporary file and then renamed into place. The temporary name comes from a UUID and a counter held in memory, and a process that has already written to a File cache passes both on when it forks, so its children generate the same sequence of names. T",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-140325",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-23T01:18:04.520",
+    "description": "CHI::Driver::File versions before 0.62 for Perl allow local users to read or plant cached values via a shared default directory.\n\nCHI::Driver::File is the file-based cache driver for the CHI caching interface.\n\nWhen root_dir is not set, the cache is kept in chi-driver-file under the system temporary directory, the same path for every user. Directories and files are created with modes 0775 and 0666 before the umask is applied, and an existing directory is used without checking who owns it.\n\nA loc",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-149789",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-23T01:18:06.510",
+    "description": "Mail::Make::Entity versions before 0.24.0 for Perl leave an encoded copy of every file attachment in the shared temporary directory.\n\nMail::Make is a strict, fluent MIME email builder.\n\nencode_body writes the base64 or quoted-printable encoding of each attachment read from a file to a new temporary file. The file is created with mode 0666 less the umask, which is world-readable under the common umask 022, and is never removed.\n\nLocal users can read the attachments an application sends, after the",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-86613",
+    "score": null,
+    "severity": "UNKNOWN",
+    "published": "2026-12-23T06:18:21.517",
+    "description": "The Download Manager WordPress plugin before 3.3.78, Download Manager WordPress plugin before 7.6.8 does not verify that a solved CAPTCHA challenge belongs to the package a temporary download link is issued for, nor that the selected package uses CAPTCHA protection at all, allowing unauthenticated attackers to download files from packages restricted to specific roles or protected by a password.",
+    "kev": false
+   }
+  ],
+  "temporal": [
+   {
+    "id": "CVE-2026-156770",
+    "score": 7.1,
+    "severity": "HIGH",
+    "published": "2026-12-21T18:20:23.507",
+    "description": "hostapd 2.12 through 2.12.2 contains a missing authorization vulnerability in hostapd_handle_link_reconf_req() that allows unauthenticated associated stations to request AP MLD link additions. Attackers in radio range can send Link Reconfiguration Request frames to crash hostapd via a NULL state machine or obtain the group temporal key before the 4-way handshake.",
+    "kev": false
+   }
+  ],
+  "vault": [
+   {
+    "id": "CVE-2026-156559",
+    "score": 5.1,
+    "severity": "MEDIUM",
+    "published": "2026-12-21T15:38:36.393",
+    "description": "Perlite before 1.6.5 contains a stored cross-site scripting vulnerability in menu() in perlite/helper.php that writes vault folder names into navigation HTML without escaping. Attackers with vault write access can create or rename folders containing JavaScript that executes in every visitor's browser, bypassing HTML_SAFE_MODE protections.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156560",
+    "score": 7.1,
+    "severity": "HIGH",
+    "published": "2026-12-21T15:38:36.583",
+    "description": "Perlite before 1.6.5 contains an improper link resolution vulnerability in menu() in perlite/helper.php that allows attackers with vault write access to read files outside NOTES_PATH via symbolic links. Attackers can place a symlinked Markdown file pointing to any server-readable file, which getContent() reads with file_get_contents and exposes to any visitor as a rendered note.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-156784",
+    "score": 8.6,
+    "severity": "HIGH",
+    "published": "2026-12-21T18:20:26.773",
+    "description": "FIT 1.5.0 through 1.6.0-beta.2 contains a path traversal vulnerability because decryptPath in encrypted sync does not reject '..' segments or absolute paths. Attackers with repository push access and the shared encryption password can push tree entries decrypting to traversal sequences, creating, overwriting or deleting files outside the Obsidian vault.",
+    "kev": false
+   }
+  ]
+ },
+ "world": {
+  "kev": [
+   {
+    "id": "CVE-2026-138442",
+    "vendor": "ServiceNow",
+    "product": "ServiceNow AI Platform",
+    "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+    "added": "2026-12-22",
+    "due": "2026-12-25",
+    "ransomware": "Unknown"
+   },
+   {
+    "id": "CVE-2026-145459",
+    "vendor": "Apple",
+    "product": "iOS and iPadOS",
+    "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+    "added": "2026-12-22",
+    "due": "2026-12-25",
+    "ransomware": "Unknown"
+   }
+  ],
+  "critical": [
+   {
+    "id": "CVE-2026-156530",
+    "score": 9.4,
+    "published": "2026-12-21",
+    "matched": [
+     "redis"
+    ],
+    "description": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under allowlisted method names to reach the host Function, executing commands and reading worker database, ClickHouse and Redis ",
+    "kev": false
+   },
+   {
+    "id": "CVE-2021-48010",
+    "score": 9.3,
+    "published": "2026-12-22",
+    "matched": [
+     "node.js"
+    ],
+    "description": "find-process 1.0.1 before 1.4.5 contains an OS command injection vulnerability in lib/find_process.js that allows attackers to execute shell commands through an unvalidated pid value. Attackers controlling the pid passed to find('pid', value) can inject shell metacharacters like semicolons, backticks or $() into the ps command to run commands with Node.js process privileges.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-158278",
+    "score": 9.3,
+    "published": "2026-12-22",
+    "matched": [
+     "github"
+    ],
+    "description": "Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting vulnerability in the /api/outstatic/media/* route that serves fetched GitHub files without Content-Type or CSP headers. Attackers can send signed-in editors a media link to attacker-hosted HTML or SVG files, executing script that steals the editor's session and repo-scoped GitHub token.",
+    "kev": false
+   },
+   {
+    "id": "CVE-2026-144413",
+    "score": 9.1,
+    "published": "2026-12-23",
+    "matched": [
+     "wordpress"
+    ],
+    "description": "The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 1.2.16 This is due to the `add_multiple_email_recipients()` function falling back to reading the `_wmep_email_2` parameter directly from `$_REQUEST` \u2014 without any capability check or ownership verification \u2014 when the target user has no stor",
+    "kev": false
+   }
+  ],
+  "critical_total": 39,
+  "errors": []
+ }
+}
